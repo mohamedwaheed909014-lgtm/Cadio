@@ -1,0 +1,24 @@
+OpenSCAD syntax reminders:
+
+- cube([x, y, z], center=false);
+- cylinder(h=height, d=diameter, center=false, $fn=96);
+- translate([x, y, z]) child();
+- rotate([rx, ry, rz]) child();
+- difference() { main_shape(); cut_shape(); }
+- union() { shape_a(); shape_b(); }
+- module part_name(parameter=value) { ... }
+
+Common output style for reusable mechanical parts:
+
+shaft_diameter = 20;
+body_length = 60;
+wall_thickness = 8;
+
+module sample_part() {
+    difference() {
+        cube([body_length, 40, 24], center=true);
+        cylinder(h=40, d=shaft_diameter + 0.5, center=true, $fn=96);
+    }
+}
+
+sample_part();

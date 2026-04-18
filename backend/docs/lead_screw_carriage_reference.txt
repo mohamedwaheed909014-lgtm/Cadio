@@ -1,0 +1,7 @@
+Lead screw carriage reference:
+
+- A carriage or nut holder should expose nut_outer_diameter, nut_height, carriage_length, carriage_width, carriage_height, rail_spacing, and mounting_hole_diameter.
+- Use a central cavity for the lead screw nut and separate mounting holes for attachment to the moving carriage.
+- Keep the nut pocket depth realistic so the nut is properly retained.
+- If rails or rods are implied, expose their spacing and diameters as editable parameters.
+- The final geometry should favor symmetry and straightforward assembly.

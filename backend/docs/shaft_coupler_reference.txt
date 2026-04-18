@@ -1,0 +1,7 @@
+Shaft coupler reference:
+
+- A shaft coupler often includes outer_diameter, coupler_length, shaft_a_diameter, shaft_b_diameter, clamp_gap, and screw_diameter.
+- For a split clamp coupler, use a cylinder body and subtract two coaxial shaft bores from opposite sides if the shafts differ.
+- Add a narrow clamp slit through the body and radial screw holes for tightening.
+- Keep enough material around the bores so the part remains mechanically useful.
+- Use a high $fn value for cylindrical parts to improve circularity in OpenSCAD previews.

@@ -1,0 +1,8 @@
+Bearing housing design reference:
+
+- Pillow block and simple bearing housings typically expose shaft_diameter, bearing_outer_diameter, bearing_width, housing_length, housing_width, base_thickness, and hole_spacing.
+- The bore clearance should be slightly larger than the shaft diameter when the shaft passes through the body.
+- For printable concepts, a wall thickness of 6 mm to 10 mm is a practical default for medium-size housings.
+- Mounting holes should be symmetric about the part centerline and offset enough to preserve edge distance.
+- A common structure is a rectangular or rounded base, an elevated housing boss, and a cylindrical cavity for the bearing.
+- Use difference() to subtract the bearing seat and through bore from the housing block.

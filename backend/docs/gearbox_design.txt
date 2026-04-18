@@ -1,0 +1,14 @@
+Gearbox design fundamentals:
+- Use concentric shafts and bearings to support input and output loads.
+- Choose spur gears with matched module and pressure angle for quiet operation.
+- Keep center distance stable with rigid bearing blocks.
+- Use a casing with internal ribs to reduce deflection.
+- Provide access ports for lubrication and assembly.
+- In OpenSCAD, model gear pairs using involute profiles and align with shafts.
+
+Design inputs:
+- input shaft diameter
+- output shaft diameter
+- gear module
+- number of teeth
+- housing thickness

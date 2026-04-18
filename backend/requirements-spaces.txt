@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+openai
+requests
+scikit-learn
+numpy
+pydantic

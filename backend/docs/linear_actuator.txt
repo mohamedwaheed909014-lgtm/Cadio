@@ -1,0 +1,11 @@
+Linear actuator design details:
+- Use a lead screw or belt drive for linear motion.
+- Support the carriage with linear rails or smooth rods.
+- Keep the drive nut aligned with the screw to prevent binding.
+- Add mounting features for motors and sensors.
+- Keep moving parts outside the fixed frame where possible.
+
+OpenSCAD patterns:
+- model the housing with hull and linear_extrude shapes
+- use difference() to cut bolt holes and slots
+- assemble lead screw with threaded rod and nut features in separate modules

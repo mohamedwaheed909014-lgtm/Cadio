@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mechanical OpenSCAD Copilot</title>
+  <link rel="stylesheet" href="styles.css?v=20260418b" />
+</head>
+<body>
+  <div class="page-shell">
+    <div class="ambient-grid" aria-hidden="true"></div>
+    <header class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Bachelor Project Prototype</p>
+        <h1>Mechanical OpenSCAD Copilot</h1>
+        <p class="hero-text">
+          Generate parametric mechanical parts with RAG-assisted OpenSCAD prompts,
+          switch between local and cloud LLMs, and review code quality before export.
+        </p>
+      </div>
+      <div class="hero-panel">
+        <div class="metric">
+          <span class="metric-label">Focus</span>
+          <strong>Mechanical parts</strong>
+        </div>
+        <div class="metric">
+          <span class="metric-label">Output</span>
+          <strong>Parametric OpenSCAD</strong>
+        </div>
+        <div class="metric">
+          <span class="metric-label">RAG</span>
+          <strong id="doc-count">Loading...</strong>
+        </div>
+      </div>
+    </header>
+
+    <main class="workspace">
+      <section class="control-deck card">
+        <div class="section-heading">
+          <p class="kicker">Generator</p>
+          <h2>Design Request</h2>
+        </div>
+
+        <form id="chat-form" class="chat-form">
+          <label class="field">
+            <span>Provider</span>
+            <select id="provider"></select>
+          </label>
+
+          <label class="field">
+            <span>Model</span>
+            <select id="model"></select>
+          </label>
+
+          <label class="field">
+            <span>Temperature <strong id="temperature-value">0.20</strong></span>
+            <input id="temperature" type="range" min="0" max="1.2" step="0.05" value="0.2" />
+          </label>
+
+          <label class="field">
+            <span>RAG Documents <strong id="top-k-value">4</strong></span>
+            <input id="top-k" type="range" min="1" max="8" step="1" value="4" />
+          </label>
+
+          <label class="field">
+            <span>Generation Mode</span>
+            <div class="toggle-row">
+              <input id="allow-fallback" type="checkbox" checked />
+              <label for="allow-fallback" class="toggle-label">Allow OpenAI fallback if Ollama fails</label>
+            </div>
+          </label>
+
+          <label class="field field-large">
+            <span>Part Prompt</span>
+            <textarea
+              id="prompt"
+              rows="8"
+              placeholder="Example: Design a pillow block bearing housing for a 20 mm shaft, with two M8 mounting holes, 8 mm wall thickness, and clearance for a 6204 bearing."
+            ></textarea>
+          </label>
+
+          <div class="quick-prompts" id="quick-prompts">
+            <button type="button" class="chip">20 mm pillow block bearing housing</button>
+            <button type="button" class="chip">L-bracket with slotted mounting holes</button>
+            <button type="button" class="chip">Parametric shaft coupler</button>
+            <button type="button" class="chip">Flanged motor mount plate</button>
+            <button type="button" class="chip">Lead screw nut carriage block</button>
+          </div>
+
+          <button id="submit-button" class="primary-button" type="submit">Generate OpenSCAD</button>
+        </form>
+      </section>
+
+      <section class="output-deck">
+        <div class="status-row card">
+          <div>
+            <p class="kicker">System</p>
+            <h2>Session Status</h2>
+          </div>
+          <div id="status-pill" class="status-pill">Loading services...</div>
+        </div>
+
+        <section class="conversation card">
+          <div class="section-heading">
+            <p class="kicker">Chat</p>
+            <h2>Conversation</h2>
+          </div>
+          <div id="chat-window" class="chat-window"></div>
+        </section>
+
+        <section class="card">
+          <div class="panel-topline">
+            <div class="section-heading">
+              <p class="kicker">Result</p>
+              <h2>Generated OpenSCAD</h2>
+            </div>
+            <div class="panel-actions">
+              <button id="copy-button" class="ghost-button" type="button">Copy</button>
+              <button id="download-button" class="ghost-button" type="button">Download .scad</button>
+            </div>
+          </div>
+          <pre id="code-output" class="code-output">Your generated parametric code will appear here.</pre>
+        </section>
+
+        <section class="double-grid">
+          <section class="card">
+            <div class="section-heading">
+              <p class="kicker">RAG</p>
+              <h2>Retrieved References</h2>
+            </div>
+            <div id="references" class="stack-list empty-state">No retrieval results yet.</div>
+          </section>
+
+          <section class="card">
+            <div class="section-heading">
+              <p class="kicker">Checks</p>
+              <h2>Validity Signals</h2>
+            </div>
+            <div id="validation" class="stack-list empty-state">Validation checks will appear after generation.</div>
+          </section>
+        </section>
+      </section>
+    </main>
+  </div>
+  <script src="main.js?v=20260418b"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+Mechanical bracket reference:
+
+- Parametric brackets should expose plate_thickness, leg_a_length, leg_b_length, width, hole_diameter, and edge_margin.
+- L-brackets can be modeled from two orthogonal plates using union().
+- Slotted mounting holes can be formed by hulling two cylinders or subtracting a rounded rectangle from the plate.
+- Maintain realistic edge margins between holes and free edges to avoid weak geometry.
+- When modeling a motor bracket or mount plate, include mounting pattern spacing as separate parameters rather than fixed coordinates.

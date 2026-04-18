@@ -1,0 +1,15 @@
+.git
+.gitignore
+.venv
+backend/.venv
+backend/__pycache__
+frontend/node_modules
+**/__pycache__
+*.pyc
+*.pyo
+*.pyd
+*.log
+lt.out.log
+lt.err.log
+uvicorn.out.log
+uvicorn.err.log
