@@ -1,0 +1,4256 @@
+OPENSCAD EXAMPLE VARIATIONS FOR THREAD KNOB SHAFT FEATURE
+Source family: threads_knobs_shaft_features_reference
+Purpose: Generated parametric OpenSCAD examples derived from the mechanical rules in the matching RAG document.
+Use: Treat these as implementation examples. Preserve user dimensions and design intent.
+Count: 250 examples.
+
+
+Example 001: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=41; width=21; height=7; hole_d=5; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_1(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_1();
+```
+
+Example 002: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=42; width=22; height=8; hole_d=6; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_2(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_2();
+```
+
+Example 003: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=43; width=23; height=9; hole_d=7; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_3(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_3();
+```
+
+Example 004: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=44; width=24; height=10; hole_d=8; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_4(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_4();
+```
+
+Example 005: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=45; width=25; height=11; hole_d=9; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_5(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_5();
+```
+
+Example 006: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=46; width=26; height=12; hole_d=4; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_6(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_6();
+```
+
+Example 007: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=47; width=27; height=13; hole_d=5; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_7(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_7();
+```
+
+Example 008: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=48; width=28; height=14; hole_d=6; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_8(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_8();
+```
+
+Example 009: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=49; width=29; height=15; hole_d=7; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_9(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_9();
+```
+
+Example 010: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=50; width=30; height=16; hole_d=8; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_10(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_10();
+```
+
+Example 011: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=51; width=31; height=17; hole_d=9; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_11(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_11();
+```
+
+Example 012: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=52; width=32; height=6; hole_d=4; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_12(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_12();
+```
+
+Example 013: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=53; width=33; height=7; hole_d=5; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_13(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_13();
+```
+
+Example 014: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=54; width=34; height=8; hole_d=6; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_14(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_14();
+```
+
+Example 015: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=55; width=35; height=9; hole_d=7; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_15(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_15();
+```
+
+Example 016: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=56; width=36; height=10; hole_d=8; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_16(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_16();
+```
+
+Example 017: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=57; width=37; height=11; hole_d=9; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_17(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_17();
+```
+
+Example 018: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=58; width=38; height=12; hole_d=4; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_18(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_18();
+```
+
+Example 019: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=59; width=39; height=13; hole_d=5; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_19(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_19();
+```
+
+Example 020: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=60; width=40; height=14; hole_d=6; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_20(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_20();
+```
+
+Example 021: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=61; width=41; height=15; hole_d=7; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_21(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_21();
+```
+
+Example 022: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=62; width=42; height=16; hole_d=8; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_22(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_22();
+```
+
+Example 023: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=63; width=43; height=17; hole_d=9; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_23(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_23();
+```
+
+Example 024: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=64; width=44; height=6; hole_d=4; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_24(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_24();
+```
+
+Example 025: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=65; width=45; height=7; hole_d=5; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_25(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_25();
+```
+
+Example 026: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=66; width=46; height=8; hole_d=6; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_26(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_26();
+```
+
+Example 027: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=67; width=47; height=9; hole_d=7; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_27(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_27();
+```
+
+Example 028: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=68; width=48; height=10; hole_d=8; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_28(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_28();
+```
+
+Example 029: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=69; width=49; height=11; hole_d=9; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_29(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_29();
+```
+
+Example 030: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=70; width=20; height=12; hole_d=4; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_30(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_30();
+```
+
+Example 031: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=71; width=21; height=13; hole_d=5; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_31(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_31();
+```
+
+Example 032: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=72; width=22; height=14; hole_d=6; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_32(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_32();
+```
+
+Example 033: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=73; width=23; height=15; hole_d=7; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_33(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_33();
+```
+
+Example 034: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=74; width=24; height=16; hole_d=8; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_34(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_34();
+```
+
+Example 035: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=75; width=25; height=17; hole_d=9; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_35(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_35();
+```
+
+Example 036: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=76; width=26; height=6; hole_d=4; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_36(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_36();
+```
+
+Example 037: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=77; width=27; height=7; hole_d=5; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_37(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_37();
+```
+
+Example 038: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=78; width=28; height=8; hole_d=6; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_38(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_38();
+```
+
+Example 039: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=79; width=29; height=9; hole_d=7; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_39(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_39();
+```
+
+Example 040: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=80; width=30; height=10; hole_d=8; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_40(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_40();
+```
+
+Example 041: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=81; width=31; height=11; hole_d=9; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_41(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_41();
+```
+
+Example 042: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=82; width=32; height=12; hole_d=4; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_42(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_42();
+```
+
+Example 043: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=83; width=33; height=13; hole_d=5; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_43(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_43();
+```
+
+Example 044: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=84; width=34; height=14; hole_d=6; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_44(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_44();
+```
+
+Example 045: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=85; width=35; height=15; hole_d=7; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_45(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_45();
+```
+
+Example 046: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=86; width=36; height=16; hole_d=8; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_46(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_46();
+```
+
+Example 047: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=87; width=37; height=17; hole_d=9; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_47(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_47();
+```
+
+Example 048: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=88; width=38; height=6; hole_d=4; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_48(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_48();
+```
+
+Example 049: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=89; width=39; height=7; hole_d=5; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_49(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_49();
+```
+
+Example 050: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=90; width=40; height=8; hole_d=6; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_50(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_50();
+```
+
+Example 051: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=91; width=41; height=9; hole_d=7; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_51(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_51();
+```
+
+Example 052: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=92; width=42; height=10; hole_d=8; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_52(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_52();
+```
+
+Example 053: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=93; width=43; height=11; hole_d=9; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_53(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_53();
+```
+
+Example 054: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=94; width=44; height=12; hole_d=4; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_54(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_54();
+```
+
+Example 055: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=40; width=45; height=13; hole_d=5; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_55(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_55();
+```
+
+Example 056: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=41; width=46; height=14; hole_d=6; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_56(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_56();
+```
+
+Example 057: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=42; width=47; height=15; hole_d=7; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_57(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_57();
+```
+
+Example 058: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=43; width=48; height=16; hole_d=8; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_58(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_58();
+```
+
+Example 059: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=44; width=49; height=17; hole_d=9; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_59(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_59();
+```
+
+Example 060: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=45; width=20; height=6; hole_d=4; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_60(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_60();
+```
+
+Example 061: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=46; width=21; height=7; hole_d=5; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_61(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_61();
+```
+
+Example 062: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=47; width=22; height=8; hole_d=6; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_62(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_62();
+```
+
+Example 063: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=48; width=23; height=9; hole_d=7; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_63(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_63();
+```
+
+Example 064: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=49; width=24; height=10; hole_d=8; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_64(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_64();
+```
+
+Example 065: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=50; width=25; height=11; hole_d=9; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_65(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_65();
+```
+
+Example 066: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=51; width=26; height=12; hole_d=4; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_66(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_66();
+```
+
+Example 067: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=52; width=27; height=13; hole_d=5; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_67(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_67();
+```
+
+Example 068: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=53; width=28; height=14; hole_d=6; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_68(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_68();
+```
+
+Example 069: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=54; width=29; height=15; hole_d=7; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_69(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_69();
+```
+
+Example 070: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=55; width=30; height=16; hole_d=8; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_70(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_70();
+```
+
+Example 071: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=56; width=31; height=17; hole_d=9; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_71(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_71();
+```
+
+Example 072: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=57; width=32; height=6; hole_d=4; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_72(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_72();
+```
+
+Example 073: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=58; width=33; height=7; hole_d=5; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_73(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_73();
+```
+
+Example 074: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=59; width=34; height=8; hole_d=6; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_74(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_74();
+```
+
+Example 075: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=60; width=35; height=9; hole_d=7; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_75(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_75();
+```
+
+Example 076: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=61; width=36; height=10; hole_d=8; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_76(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_76();
+```
+
+Example 077: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=62; width=37; height=11; hole_d=9; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_77(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_77();
+```
+
+Example 078: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=63; width=38; height=12; hole_d=4; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_78(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_78();
+```
+
+Example 079: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=64; width=39; height=13; hole_d=5; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_79(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_79();
+```
+
+Example 080: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=65; width=40; height=14; hole_d=6; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_80(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_80();
+```
+
+Example 081: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=66; width=41; height=15; hole_d=7; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_81(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_81();
+```
+
+Example 082: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=67; width=42; height=16; hole_d=8; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_82(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_82();
+```
+
+Example 083: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=68; width=43; height=17; hole_d=9; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_83(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_83();
+```
+
+Example 084: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=69; width=44; height=6; hole_d=4; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_84(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_84();
+```
+
+Example 085: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=70; width=45; height=7; hole_d=5; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_85(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_85();
+```
+
+Example 086: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=71; width=46; height=8; hole_d=6; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_86(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_86();
+```
+
+Example 087: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=72; width=47; height=9; hole_d=7; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_87(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_87();
+```
+
+Example 088: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=73; width=48; height=10; hole_d=8; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_88(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_88();
+```
+
+Example 089: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=74; width=49; height=11; hole_d=9; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_89(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_89();
+```
+
+Example 090: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=75; width=20; height=12; hole_d=4; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_90(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_90();
+```
+
+Example 091: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=76; width=21; height=13; hole_d=5; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_91(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_91();
+```
+
+Example 092: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=77; width=22; height=14; hole_d=6; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_92(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_92();
+```
+
+Example 093: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=78; width=23; height=15; hole_d=7; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_93(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_93();
+```
+
+Example 094: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=79; width=24; height=16; hole_d=8; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_94(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_94();
+```
+
+Example 095: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=80; width=25; height=17; hole_d=9; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_95(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_95();
+```
+
+Example 096: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=81; width=26; height=6; hole_d=4; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_96(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_96();
+```
+
+Example 097: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=82; width=27; height=7; hole_d=5; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_97(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_97();
+```
+
+Example 098: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=83; width=28; height=8; hole_d=6; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_98(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_98();
+```
+
+Example 099: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=84; width=29; height=9; hole_d=7; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_99(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_99();
+```
+
+Example 100: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=85; width=30; height=10; hole_d=8; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_100(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_100();
+```
+
+Example 101: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=86; width=31; height=11; hole_d=9; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_101(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_101();
+```
+
+Example 102: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=87; width=32; height=12; hole_d=4; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_102(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_102();
+```
+
+Example 103: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=88; width=33; height=13; hole_d=5; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_103(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_103();
+```
+
+Example 104: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=89; width=34; height=14; hole_d=6; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_104(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_104();
+```
+
+Example 105: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=90; width=35; height=15; hole_d=7; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_105(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_105();
+```
+
+Example 106: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=91; width=36; height=16; hole_d=8; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_106(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_106();
+```
+
+Example 107: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=92; width=37; height=17; hole_d=9; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_107(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_107();
+```
+
+Example 108: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=93; width=38; height=6; hole_d=4; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_108(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_108();
+```
+
+Example 109: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=94; width=39; height=7; hole_d=5; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_109(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_109();
+```
+
+Example 110: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=40; width=40; height=8; hole_d=6; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_110(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_110();
+```
+
+Example 111: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=41; width=41; height=9; hole_d=7; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_111(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_111();
+```
+
+Example 112: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=42; width=42; height=10; hole_d=8; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_112(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_112();
+```
+
+Example 113: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=43; width=43; height=11; hole_d=9; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_113(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_113();
+```
+
+Example 114: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=44; width=44; height=12; hole_d=4; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_114(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_114();
+```
+
+Example 115: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=45; width=45; height=13; hole_d=5; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_115(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_115();
+```
+
+Example 116: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=46; width=46; height=14; hole_d=6; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_116(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_116();
+```
+
+Example 117: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=47; width=47; height=15; hole_d=7; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_117(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_117();
+```
+
+Example 118: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=48; width=48; height=16; hole_d=8; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_118(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_118();
+```
+
+Example 119: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=49; width=49; height=17; hole_d=9; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_119(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_119();
+```
+
+Example 120: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=50; width=20; height=6; hole_d=4; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_120(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_120();
+```
+
+Example 121: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=51; width=21; height=7; hole_d=5; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_121(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_121();
+```
+
+Example 122: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=52; width=22; height=8; hole_d=6; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_122(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_122();
+```
+
+Example 123: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=53; width=23; height=9; hole_d=7; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_123(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_123();
+```
+
+Example 124: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=54; width=24; height=10; hole_d=8; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_124(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_124();
+```
+
+Example 125: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=55; width=25; height=11; hole_d=9; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_125(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_125();
+```
+
+Example 126: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=56; width=26; height=12; hole_d=4; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_126(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_126();
+```
+
+Example 127: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=57; width=27; height=13; hole_d=5; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_127(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_127();
+```
+
+Example 128: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=58; width=28; height=14; hole_d=6; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_128(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_128();
+```
+
+Example 129: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=59; width=29; height=15; hole_d=7; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_129(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_129();
+```
+
+Example 130: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=60; width=30; height=16; hole_d=8; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_130(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_130();
+```
+
+Example 131: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=61; width=31; height=17; hole_d=9; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_131(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_131();
+```
+
+Example 132: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=62; width=32; height=6; hole_d=4; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_132(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_132();
+```
+
+Example 133: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=63; width=33; height=7; hole_d=5; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_133(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_133();
+```
+
+Example 134: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=64; width=34; height=8; hole_d=6; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_134(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_134();
+```
+
+Example 135: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=65; width=35; height=9; hole_d=7; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_135(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_135();
+```
+
+Example 136: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=66; width=36; height=10; hole_d=8; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_136(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_136();
+```
+
+Example 137: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=67; width=37; height=11; hole_d=9; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_137(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_137();
+```
+
+Example 138: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=68; width=38; height=12; hole_d=4; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_138(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_138();
+```
+
+Example 139: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=69; width=39; height=13; hole_d=5; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_139(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_139();
+```
+
+Example 140: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=70; width=40; height=14; hole_d=6; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_140(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_140();
+```
+
+Example 141: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=71; width=41; height=15; hole_d=7; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_141(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_141();
+```
+
+Example 142: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=72; width=42; height=16; hole_d=8; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_142(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_142();
+```
+
+Example 143: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=73; width=43; height=17; hole_d=9; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_143(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_143();
+```
+
+Example 144: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=74; width=44; height=6; hole_d=4; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_144(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_144();
+```
+
+Example 145: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=75; width=45; height=7; hole_d=5; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_145(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_145();
+```
+
+Example 146: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=76; width=46; height=8; hole_d=6; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_146(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_146();
+```
+
+Example 147: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=77; width=47; height=9; hole_d=7; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_147(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_147();
+```
+
+Example 148: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=78; width=48; height=10; hole_d=8; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_148(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_148();
+```
+
+Example 149: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=79; width=49; height=11; hole_d=9; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_149(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_149();
+```
+
+Example 150: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=80; width=20; height=12; hole_d=4; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_150(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_150();
+```
+
+Example 151: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=81; width=21; height=13; hole_d=5; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_151(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_151();
+```
+
+Example 152: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=82; width=22; height=14; hole_d=6; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_152(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_152();
+```
+
+Example 153: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=83; width=23; height=15; hole_d=7; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_153(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_153();
+```
+
+Example 154: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=84; width=24; height=16; hole_d=8; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_154(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_154();
+```
+
+Example 155: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=85; width=25; height=17; hole_d=9; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_155(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_155();
+```
+
+Example 156: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=86; width=26; height=6; hole_d=4; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_156(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_156();
+```
+
+Example 157: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=87; width=27; height=7; hole_d=5; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_157(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_157();
+```
+
+Example 158: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=88; width=28; height=8; hole_d=6; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_158(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_158();
+```
+
+Example 159: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=89; width=29; height=9; hole_d=7; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_159(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_159();
+```
+
+Example 160: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=90; width=30; height=10; hole_d=8; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_160(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_160();
+```
+
+Example 161: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=91; width=31; height=11; hole_d=9; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_161(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_161();
+```
+
+Example 162: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=92; width=32; height=12; hole_d=4; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_162(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_162();
+```
+
+Example 163: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=93; width=33; height=13; hole_d=5; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_163(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_163();
+```
+
+Example 164: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=94; width=34; height=14; hole_d=6; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_164(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_164();
+```
+
+Example 165: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=40; width=35; height=15; hole_d=7; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_165(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_165();
+```
+
+Example 166: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=41; width=36; height=16; hole_d=8; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_166(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_166();
+```
+
+Example 167: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=42; width=37; height=17; hole_d=9; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_167(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_167();
+```
+
+Example 168: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=43; width=38; height=6; hole_d=4; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_168(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_168();
+```
+
+Example 169: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=44; width=39; height=7; hole_d=5; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_169(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_169();
+```
+
+Example 170: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=45; width=40; height=8; hole_d=6; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_170(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_170();
+```
+
+Example 171: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=46; width=41; height=9; hole_d=7; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_171(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_171();
+```
+
+Example 172: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=47; width=42; height=10; hole_d=8; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_172(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_172();
+```
+
+Example 173: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=48; width=43; height=11; hole_d=9; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_173(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_173();
+```
+
+Example 174: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=49; width=44; height=12; hole_d=4; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_174(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_174();
+```
+
+Example 175: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=50; width=45; height=13; hole_d=5; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_175(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_175();
+```
+
+Example 176: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=51; width=46; height=14; hole_d=6; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_176(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_176();
+```
+
+Example 177: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=52; width=47; height=15; hole_d=7; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_177(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_177();
+```
+
+Example 178: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=53; width=48; height=16; hole_d=8; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_178(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_178();
+```
+
+Example 179: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=54; width=49; height=17; hole_d=9; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_179(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_179();
+```
+
+Example 180: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=55; width=20; height=6; hole_d=4; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_180(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_180();
+```
+
+Example 181: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=56; width=21; height=7; hole_d=5; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_181(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_181();
+```
+
+Example 182: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=57; width=22; height=8; hole_d=6; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_182(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_182();
+```
+
+Example 183: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=58; width=23; height=9; hole_d=7; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_183(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_183();
+```
+
+Example 184: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=59; width=24; height=10; hole_d=8; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_184(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_184();
+```
+
+Example 185: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=60; width=25; height=11; hole_d=9; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_185(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_185();
+```
+
+Example 186: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=61; width=26; height=12; hole_d=4; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_186(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_186();
+```
+
+Example 187: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=62; width=27; height=13; hole_d=5; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_187(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_187();
+```
+
+Example 188: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=63; width=28; height=14; hole_d=6; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_188(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_188();
+```
+
+Example 189: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=64; width=29; height=15; hole_d=7; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_189(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_189();
+```
+
+Example 190: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=65; width=30; height=16; hole_d=8; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_190(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_190();
+```
+
+Example 191: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=66; width=31; height=17; hole_d=9; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_191(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_191();
+```
+
+Example 192: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=67; width=32; height=6; hole_d=4; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_192(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_192();
+```
+
+Example 193: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=68; width=33; height=7; hole_d=5; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_193(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_193();
+```
+
+Example 194: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=69; width=34; height=8; hole_d=6; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_194(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_194();
+```
+
+Example 195: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=70; width=35; height=9; hole_d=7; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_195(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_195();
+```
+
+Example 196: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=71; width=36; height=10; hole_d=8; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_196(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_196();
+```
+
+Example 197: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=72; width=37; height=11; hole_d=9; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_197(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_197();
+```
+
+Example 198: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=73; width=38; height=12; hole_d=4; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_198(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_198();
+```
+
+Example 199: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=74; width=39; height=13; hole_d=5; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_199(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_199();
+```
+
+Example 200: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=75; width=40; height=14; hole_d=6; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_200(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_200();
+```
+
+Example 201: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=76; width=41; height=15; hole_d=7; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_201(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_201();
+```
+
+Example 202: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=77; width=42; height=16; hole_d=8; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_202(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_202();
+```
+
+Example 203: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=78; width=43; height=17; hole_d=9; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_203(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_203();
+```
+
+Example 204: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=79; width=44; height=6; hole_d=4; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_204(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_204();
+```
+
+Example 205: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=80; width=45; height=7; hole_d=5; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_205(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_205();
+```
+
+Example 206: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=81; width=46; height=8; hole_d=6; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_206(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_206();
+```
+
+Example 207: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=82; width=47; height=9; hole_d=7; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_207(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_207();
+```
+
+Example 208: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=83; width=48; height=10; hole_d=8; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_208(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_208();
+```
+
+Example 209: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=84; width=49; height=11; hole_d=9; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_209(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_209();
+```
+
+Example 210: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=85; width=20; height=12; hole_d=4; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_210(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_210();
+```
+
+Example 211: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=86; width=21; height=13; hole_d=5; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_211(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_211();
+```
+
+Example 212: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=87; width=22; height=14; hole_d=6; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_212(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_212();
+```
+
+Example 213: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=88; width=23; height=15; hole_d=7; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_213(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_213();
+```
+
+Example 214: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=89; width=24; height=16; hole_d=8; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_214(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_214();
+```
+
+Example 215: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=90; width=25; height=17; hole_d=9; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_215(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_215();
+```
+
+Example 216: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=91; width=26; height=6; hole_d=4; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_216(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_216();
+```
+
+Example 217: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=92; width=27; height=7; hole_d=5; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_217(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_217();
+```
+
+Example 218: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=93; width=28; height=8; hole_d=6; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_218(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_218();
+```
+
+Example 219: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=94; width=29; height=9; hole_d=7; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_219(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_219();
+```
+
+Example 220: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=40; width=30; height=10; hole_d=8; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_220(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_220();
+```
+
+Example 221: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=41; width=31; height=11; hole_d=9; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_221(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_221();
+```
+
+Example 222: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=42; width=32; height=12; hole_d=4; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_222(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_222();
+```
+
+Example 223: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=43; width=33; height=13; hole_d=5; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_223(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_223();
+```
+
+Example 224: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=44; width=34; height=14; hole_d=6; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_224(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_224();
+```
+
+Example 225: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=45; width=35; height=15; hole_d=7; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_225(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_225();
+```
+
+Example 226: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=46; width=36; height=16; hole_d=8; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_226(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_226();
+```
+
+Example 227: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=47; width=37; height=17; hole_d=9; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_227(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_227();
+```
+
+Example 228: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=48; width=38; height=6; hole_d=4; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_228(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_228();
+```
+
+Example 229: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=49; width=39; height=7; hole_d=5; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_229(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_229();
+```
+
+Example 230: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=50; width=40; height=8; hole_d=6; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_230(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_230();
+```
+
+Example 231: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=51; width=41; height=9; hole_d=7; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_231(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_231();
+```
+
+Example 232: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=52; width=42; height=10; hole_d=8; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_232(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_232();
+```
+
+Example 233: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=53; width=43; height=11; hole_d=9; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_233(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_233();
+```
+
+Example 234: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=54; width=44; height=12; hole_d=4; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_234(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_234();
+```
+
+Example 235: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=55; width=45; height=13; hole_d=5; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_235(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_235();
+```
+
+Example 236: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=56; width=46; height=14; hole_d=6; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_236(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_236();
+```
+
+Example 237: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=57; width=47; height=15; hole_d=7; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_237(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_237();
+```
+
+Example 238: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=58; width=48; height=16; hole_d=8; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_238(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_238();
+```
+
+Example 239: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=59; width=49; height=17; hole_d=9; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_239(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_239();
+```
+
+Example 240: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=60; width=20; height=6; hole_d=4; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_240(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_240();
+```
+
+Example 241: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=61; width=21; height=7; hole_d=5; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_241(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_241();
+```
+
+Example 242: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=62; width=22; height=8; hole_d=6; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_242(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_242();
+```
+
+Example 243: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=63; width=23; height=9; hole_d=7; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_243(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_243();
+```
+
+Example 244: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=64; width=24; height=10; hole_d=8; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_244(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_244();
+```
+
+Example 245: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=65; width=25; height=11; hole_d=9; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_245(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_245();
+```
+
+Example 246: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=66; width=26; height=12; hole_d=4; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_246(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_246();
+```
+
+Example 247: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=67; width=27; height=13; hole_d=5; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_247(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_247();
+```
+
+Example 248: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=68; width=28; height=14; hole_d=6; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_248(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_248();
+```
+
+Example 249: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=69; width=29; height=15; hole_d=7; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_249(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_249();
+```
+
+Example 250: thread knob shaft feature parametric block variation
+```scad
+$fn=96;
+length=70; width=30; height=16; hole_d=8; hole_spacing=length-16; boss_d=hole_d+10; boss_h=height/2;
+module part_250(){
+ difference(){
+  union(){
+   cube([length,width,height],center=true);
+   for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,height/2+boss_h/2]) cylinder(h=boss_h,d=boss_d,center=true);
+  }
+  for(x=[-hole_spacing/2,hole_spacing/2]) translate([x,0,0]) cylinder(h=height+boss_h+2,d=hole_d,center=true);
+  translate([0,0,0]) cube([length/3,width+2,height/2],center=true);
+ }
+}
+part_250();
+```

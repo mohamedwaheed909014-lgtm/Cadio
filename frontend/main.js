@@ -1,280 +1,390 @@
-const form = document.querySelector('#chat-form');
-const promptInput = document.querySelector('#prompt');
+/* ═══════════════════════════════════════════════════════════════════
+   OpenSCAD Mechanical Copilot — main.js
+   Chat-native refinement · OpenSCAD-only enforcement · RAG status
+═══════════════════════════════════════════════════════════════════ */
+
+// ── DOM ─────────────────────────────────────────────────────────────
+const promptInput    = document.querySelector('#prompt');
 const providerSelect = document.querySelector('#provider');
-const modelSelect = document.querySelector('#model');
+const modelSelect    = document.querySelector('#model');
 const temperatureInput = document.querySelector('#temperature');
-const topKInput = document.querySelector('#top-k');
-const allowFallbackInput = document.querySelector('#allow-fallback');
-const temperatureValue = document.querySelector('#temperature-value');
-const topKValue = document.querySelector('#top-k-value');
-const chatWindow = document.querySelector('#chat-window');
-const statusPill = document.querySelector('#status-pill');
-const codeOutput = document.querySelector('#code-output');
-const referencesPanel = document.querySelector('#references');
-const validationPanel = document.querySelector('#validation');
-const submitButton = document.querySelector('#submit-button');
-const copyButton = document.querySelector('#copy-button');
-const downloadButton = document.querySelector('#download-button');
-const docCount = document.querySelector('#doc-count');
-const quickPrompts = document.querySelector('#quick-prompts');
+const allowFallback  = document.querySelector('#allow-fallback');
+const temperatureVal = document.querySelector('#temperature-value');
+const chatWindow     = document.querySelector('#chat-window');
+const statusDot      = document.querySelector('#status-dot');
+const statusText     = document.querySelector('#status-text');
+const codeOutput     = document.querySelector('#code-output');
+const codeFilename   = document.querySelector('#code-filename');
+const referencesEl   = document.querySelector('#references');
+const validationEl   = document.querySelector('#validation');
+const submitBtn      = document.querySelector('#submit-button');
+const copyBtn        = document.querySelector('#copy-button');
+const downloadBtn    = document.querySelector('#download-button');
+const docCountEl     = document.querySelector('#doc-count');
+const ragModeEl      = document.querySelector('#rag-mode');
+const knowledgeFilesEl = document.querySelector('#knowledge-files');
+const knowledgeSelectedEl = document.querySelector('#knowledge-selected');
+const selectAllKnowledgeBtn = document.querySelector('#select-all-knowledge');
+const clearKnowledgeBtn = document.querySelector('#clear-knowledge');
+const quickPrompts   = document.querySelector('#quick-prompts');
+const clearBtn       = document.querySelector('#clear-button');
 
-let conversationHistory = [];
-let providerMap = new Map();
-let latestCode = '';
+// ── State ────────────────────────────────────────────────────────────
+let history      = [];   // [{role, content}] full conversation
+let lastCode     = '';
+let providerMap  = new Map();
 let defaultModels = {};
+let knowledgeFiles = [];
+let selectedKnowledge = new Set();
 
-function escapeHtml(text) {
-  return text
-    .replaceAll('&', '&amp;')
-    .replaceAll('<', '&lt;')
-    .replaceAll('>', '&gt;')
-    .replaceAll('"', '&quot;');
+// ── Helpers ──────────────────────────────────────────────────────────
+function escHtml(s) {
+  return s.replaceAll('&','&amp;').replaceAll('<','&lt;')
+          .replaceAll('>','&gt;').replaceAll('"','&quot;');
 }
 
-function setStatus(message, tone = 'neutral') {
-  statusPill.textContent = message;
-  statusPill.dataset.tone = tone;
+function setStatus(msg, tone = 'neutral') {
+  statusText.textContent    = msg;
+  statusText.dataset.tone   = tone;
+  statusDot.dataset.tone    = tone;
 }
 
-function appendMessage(role, content, meta = '') {
-  const msg = document.createElement('article');
-  msg.className = `message ${role}`;
+function autoResize(el) {
+  el.style.height = 'auto';
+  el.style.height = Math.min(el.scrollHeight, 160) + 'px';
+}
 
-  const badge = document.createElement('span');
-  badge.className = 'message-badge';
-  badge.textContent = role === 'user' ? 'Engineer' : 'Copilot';
+function stripFences(code) {
+  return code.replace(/^```[\w]*\n?/gm, '').replace(/^```\s*$/gm, '').trim();
+}
 
-  const body = document.createElement('div');
-  body.className = 'message-body';
+// ── Chat window ──────────────────────────────────────────────────────
+function removeWelcome() {
+  document.querySelector('.welcome-state')?.remove();
+}
 
+function addMessage(role, content = '', meta = '') {
+  removeWelcome();
+  const art    = document.createElement('article');
+  art.className = `message ${role}`;
+  const bubble = document.createElement('div');
+  bubble.className = 'message-bubble';
   if (role === 'assistant') {
     const pre = document.createElement('pre');
-    pre.innerHTML = escapeHtml(content);
-    body.appendChild(pre);
+    pre.innerHTML = escHtml(content);
+    bubble.appendChild(pre);
   } else {
-    body.textContent = content;
+    bubble.textContent = content;
   }
-
-  msg.appendChild(badge);
-  msg.appendChild(body);
-
+  art.appendChild(bubble);
   if (meta) {
-    const foot = document.createElement('div');
-    foot.className = 'message-meta';
-    foot.textContent = meta;
-    msg.appendChild(foot);
+    const m = document.createElement('div');
+    m.className   = 'message-meta';
+    m.textContent = meta;
+    art.appendChild(m);
   }
-
-  chatWindow.appendChild(msg);
+  chatWindow.appendChild(art);
   chatWindow.scrollTop = chatWindow.scrollHeight;
-  return msg;
+  return art;
 }
 
+function addTyping() {
+  removeWelcome();
+  const art = document.createElement('article');
+  art.className = 'message assistant loading';
+  art.innerHTML = `<div class="message-bubble">
+    <div class="typing-dots"><span></span><span></span><span></span></div>
+    <span>Generating…</span>
+  </div>`;
+  chatWindow.appendChild(art);
+  chatWindow.scrollTop = chatWindow.scrollHeight;
+  return art;
+}
+
+// ── Code panel ───────────────────────────────────────────────────────
+function setCode(raw) {
+  lastCode = stripFences(raw || '');
+  codeOutput.textContent   = lastCode || '// No code generated.';
+  codeFilename.textContent = lastCode ? 'generated_part.scad' : 'no file yet';
+  copyBtn.disabled         = !lastCode;
+  downloadBtn.disabled     = !lastCode;
+}
+
+// ── RAG panels ───────────────────────────────────────────────────────
 function renderReferences(items) {
-  if (!items.length) {
-    referencesPanel.className = 'stack-list empty-state';
-    referencesPanel.textContent = 'No retrieval results returned.';
+  if (!items?.length) {
+    referencesEl.className   = 'empty-state';
+    referencesEl.textContent = 'No retrieval results returned.';
     return;
   }
-
-  referencesPanel.className = 'stack-list';
-  referencesPanel.innerHTML = items.map((item) => `
+  referencesEl.className = 'stack-list';
+  referencesEl.innerHTML = items.map(i => `
     <article class="stack-card">
       <div class="stack-card-top">
-        <strong>${escapeHtml(item.title)}</strong>
-        <span>score ${item.score}</span>
+        <strong>${escHtml(i.title)}</strong>
+        <span>score ${i.score}</span>
       </div>
-      <p>${escapeHtml(item.excerpt)}</p>
-    </article>
-  `).join('');
+      <div class="stack-card-source">${escHtml(i.source || 'local knowledge')}</div>
+      <p>${escHtml(i.excerpt || '')}</p>
+    </article>`).join('');
 }
 
 function renderValidation(items) {
-  if (!items.length) {
-    validationPanel.className = 'stack-list empty-state';
-    validationPanel.textContent = 'Validation checks will appear after generation.';
+  if (!items?.length) {
+    validationEl.className   = 'empty-state';
+    validationEl.textContent = 'Validation checks will appear after generation.';
+    return;
+  }
+  validationEl.className = 'stack-list';
+  validationEl.innerHTML = items.map(i => `
+    <article class="stack-card ${i.passed ? 'passed' : 'warning'}">
+      <div class="stack-card-top">
+        <strong>${escHtml(i.label)}</strong>
+        <span>${i.passed ? '✓ pass' : '⚠ review'}</span>
+      </div>
+      <p>${escHtml(i.detail)}</p>
+    </article>`).join('');
+}
+
+// ── Provider / model selects ─────────────────────────────────────────
+function renderKnowledgeFiles() {
+  if (!knowledgeFiles.length) {
+    knowledgeFilesEl.className = 'knowledge-files empty-knowledge';
+    knowledgeFilesEl.textContent = 'No knowledge files found.';
+    knowledgeSelectedEl.textContent = '0 selected';
     return;
   }
 
-  validationPanel.className = 'stack-list';
-  validationPanel.innerHTML = items.map((item) => `
-    <article class="stack-card ${item.passed ? 'passed' : 'warning'}">
-      <div class="stack-card-top">
-        <strong>${escapeHtml(item.label)}</strong>
-        <span>${item.passed ? 'pass' : 'review'}</span>
-      </div>
-      <p>${escapeHtml(item.detail)}</p>
-    </article>
-  `).join('');
+  knowledgeFilesEl.className = 'knowledge-files';
+  knowledgeFilesEl.innerHTML = knowledgeFiles.map(doc => `
+    <label class="knowledge-file">
+      <input type="checkbox" value="${escHtml(doc.id)}" ${selectedKnowledge.has(doc.id) ? 'checked' : ''} />
+      <span>
+        <strong>${escHtml(doc.title)}</strong>
+        <small>${Math.round((doc.chars || 0) / 100) / 10}k chars</small>
+      </span>
+    </label>`).join('');
+  knowledgeSelectedEl.textContent = `${selectedKnowledge.size} selected`;
 }
 
-function updateModelOptions(providerId, selectedModel = '') {
-  const provider = providerMap.get(providerId);
-  const models = provider?.models || [];
-  modelSelect.innerHTML = models.map((model) => `<option value="${model}">${model}</option>`).join('');
-  const preferred = selectedModel || provider?.default_model || models[0] || '';
-  if (preferred) {
-    modelSelect.value = preferred;
-  }
+function updateModels(providerId, preferred = '') {
+  const prov   = providerMap.get(providerId);
+  const models = prov?.models || [];
+  modelSelect.innerHTML = models.map(m => `<option value="${m}">${m}</option>`).join('');
+  const pick = preferred || prov?.default_model || models[0] || '';
+  if (pick) modelSelect.value = pick;
 }
 
+// ── Config load ──────────────────────────────────────────────────────
 async function loadConfig() {
-  const [statusResponse, modelsResponse] = await Promise.all([
-    fetch('/api/status'),
-    fetch('/api/models'),
-  ]);
+  const [sr, mr, kr] = await Promise.all([fetch('/api/status'), fetch('/api/models'), fetch('/api/knowledge')]);
+  if (!sr.ok || !mr.ok || !kr.ok) throw new Error('Could not load backend configuration.');
 
-  if (!statusResponse.ok || !modelsResponse.ok) {
-    throw new Error('Unable to load service configuration.');
-  }
-
-  const status = await statusResponse.json();
-  const config = await modelsResponse.json();
+  const status = await sr.json();
+  const config = await mr.json();
+  const knowledge = await kr.json();
   defaultModels = config.defaults;
 
-  docCount.textContent = `${status.documents} docs`;
-  providerMap = new Map(config.providers.map((provider) => [provider.id, provider]));
+  // Update pills
+  docCountEl.textContent = `${status.knowledge_files || status.documents} knowledge files`;
+  ragModeEl.textContent = status.rag_mode || 'file-level RAG';
+  knowledgeFiles = knowledge.documents || [];
+  selectedKnowledge = new Set();
+  renderKnowledgeFiles();
 
-  const availableProviders = config.providers
-    .filter((provider) => provider.available)
-    .map((provider) => `<option value="${provider.id}">${provider.label}</option>`);
+  providerMap = new Map(config.providers.map(p => [p.id, p]));
+  const available = config.providers.filter(p => p.available);
+  if (!available.length) throw new Error('No providers available. Start Ollama or set OPENAI_API_KEY.');
 
-  providerSelect.innerHTML = availableProviders.join('');
+  providerSelect.innerHTML = available.map(p =>
+    `<option value="${p.id}">${p.label}</option>`
+  ).join('');
+  providerSelect.value = config.defaults.provider || available[0].id;
 
-  if (!availableProviders.length) {
-    throw new Error('No available model providers. Start Ollama or set OPENAI_API_KEY.');
-  }
-
-  providerSelect.value = config.defaults.provider;
-  if (!providerSelect.value) {
-    providerSelect.value = providerSelect.options[0]?.value || '';
-  }
-
-  const selectedDefaultModel = providerSelect.value === 'openai'
+  const defModel = providerSelect.value === 'openai'
     ? config.defaults.openai_model
     : config.defaults.ollama_model;
-  updateModelOptions(providerSelect.value, selectedDefaultModel);
+  updateModels(providerSelect.value, defModel);
 
+  submitBtn.disabled = false;
+
+  const embed = status.embedding_model || status.embedding_backend;
   setStatus(
-    `Ready - ${status.embedding_backend} embeddings - ${status.documents} knowledge files`,
+    `Ready - file RAG - ${status.knowledge_files || status.documents} files - ${embed}`,
     'success'
   );
 }
 
-async function sendPrompt(payload) {
-  const response = await fetch('/api/chat', {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify(payload),
-  });
+// ── Core send ────────────────────────────────────────────────────────
+async function send(userText) {
+  const payload = {
+    prompt:        userText,
+    provider:      providerSelect.value,
+    model:         modelSelect.value,
+    temperature:   Number(temperatureInput.value),
+    allow_fallback: allowFallback.checked,
+    selected_doc_ids: Array.from(selectedKnowledge),
+    history,
+  };
 
-  const data = await response.json();
-  if (!response.ok) {
-    throw new Error(data.detail || 'Failed to call API.');
+  addMessage('user', userText);
+  const typing = addTyping();
+  submitBtn.disabled = true;
+  setStatus(`Generating · ${payload.provider}:${payload.model}`, 'working');
+
+  try {
+    const res = await fetch('/api/chat', {
+      method:  'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body:    JSON.stringify(payload),
+    });
+    const data = await res.json();
+    if (!res.ok) throw new Error(data.detail || 'API error.');
+
+    const code = stripFences(data.result || '');
+    typing.remove();
+
+    const meta = data.used_fallback
+      ? `${data.provider} · ${data.model} · fallback used`
+      : `${data.provider} · ${data.model}`;
+    addMessage('assistant', code || '// No code returned.', meta);
+
+    setCode(code);
+    renderReferences(data.retrieved  || []);
+    renderValidation(data.validation || []);
+
+    history.push({ role: 'user',      content: userText });
+    history.push({ role: 'assistant', content: code });
+
+    setStatus(
+      data.used_fallback
+        ? `Ready · fallback: ${data.provider}:${data.model}`
+        : `Ready · ${data.model}`,
+      'success'
+    );
+  } catch (err) {
+    typing.remove();
+    addMessage('assistant', `// Error: ${err.message}`);
+    setStatus(err.message, 'error');
+  } finally {
+    submitBtn.disabled = false;
   }
-
-  return data;
 }
 
+// ── Events ────────────────────────────────────────────────────────────
 temperatureInput.addEventListener('input', () => {
-  temperatureValue.textContent = Number(temperatureInput.value).toFixed(2);
-});
-
-topKInput.addEventListener('input', () => {
-  topKValue.textContent = topKInput.value;
+  temperatureVal.textContent = Number(temperatureInput.value).toFixed(2);
 });
 
 providerSelect.addEventListener('change', () => {
-  const selectedDefaultModel = providerSelect.value === 'openai'
+  const pref = providerSelect.value === 'openai'
     ? defaultModels.openai_model
     : defaultModels.ollama_model;
-  updateModelOptions(providerSelect.value, selectedDefaultModel);
+  updateModels(providerSelect.value, pref);
 });
 
-quickPrompts.addEventListener('click', (event) => {
-  const button = event.target.closest('.chip');
-  if (!button) return;
-  promptInput.value = `Design a ${button.textContent} in valid parametric OpenSCAD with clear parameters and mechanically realistic proportions.`;
+knowledgeFilesEl.addEventListener('change', e => {
+  const box = e.target.closest('input[type="checkbox"]');
+  if (!box) return;
+  if (box.checked) {
+    selectedKnowledge.add(box.value);
+  } else {
+    selectedKnowledge.delete(box.value);
+  }
+  knowledgeSelectedEl.textContent = `${selectedKnowledge.size} selected`;
+});
+
+selectAllKnowledgeBtn.addEventListener('click', () => {
+  selectedKnowledge = new Set(knowledgeFiles.map(doc => doc.id));
+  renderKnowledgeFiles();
+});
+
+clearKnowledgeBtn.addEventListener('click', () => {
+  selectedKnowledge = new Set();
+  renderKnowledgeFiles();
+});
+
+quickPrompts.addEventListener('click', e => {
+  const chip = e.target.closest('.chip');
+  if (!chip) return;
+  promptInput.value = `Design a ${chip.textContent.trim()} in parametric OpenSCAD with clearly named parameters and mechanically realistic proportions.`;
+  autoResize(promptInput);
   promptInput.focus();
 });
 
-copyButton.addEventListener('click', async () => {
-  if (!latestCode) return;
-  await navigator.clipboard.writeText(latestCode);
-  setStatus('OpenSCAD copied to clipboard.', 'success');
+promptInput.addEventListener('input', () => autoResize(promptInput));
+
+promptInput.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && !e.shiftKey) {
+    e.preventDefault();
+    handleSubmit();
+  }
 });
 
-downloadButton.addEventListener('click', () => {
-  if (!latestCode) return;
-  const blob = new Blob([latestCode], { type: 'text/plain;charset=utf-8' });
-  const url = URL.createObjectURL(blob);
-  const link = document.createElement('a');
-  link.href = url;
-  link.download = 'generated_part.scad';
-  link.click();
+submitBtn.addEventListener('click', handleSubmit);
+
+function handleSubmit() {
+  const text = promptInput.value.trim();
+  if (!text || submitBtn.disabled) return;
+  promptInput.value = '';
+  autoResize(promptInput);
+  send(text);
+}
+
+// Copy button
+copyBtn.addEventListener('click', async () => {
+  if (!lastCode) return;
+  await navigator.clipboard.writeText(lastCode);
+  const orig = copyBtn.textContent;
+  copyBtn.textContent = '✓ Copied';
+  setTimeout(() => { copyBtn.textContent = orig; }, 2000);
+  setStatus('Copied to clipboard.', 'success');
+});
+
+// Download button
+downloadBtn.addEventListener('click', () => {
+  if (!lastCode) return;
+  const blob = new Blob([lastCode], { type: 'text/plain;charset=utf-8' });
+  const url  = URL.createObjectURL(blob);
+  const a    = document.createElement('a');
+  a.href = url; a.download = 'generated_part.scad'; a.click();
   URL.revokeObjectURL(url);
   setStatus('Downloaded generated_part.scad', 'success');
 });
 
-form.addEventListener('submit', async (event) => {
-  event.preventDefault();
-  const prompt = promptInput.value.trim();
-  if (!prompt) return;
-
-  const payload = {
-    prompt,
-    provider: providerSelect.value,
-    model: modelSelect.value,
-    temperature: Number(temperatureInput.value),
-    top_k: Number(topKInput.value),
-    allow_fallback: allowFallbackInput.checked,
-    history: conversationHistory,
-  };
-
-  appendMessage('user', prompt);
-  const loadingMessage = appendMessage('assistant', 'Generating code for your mechanical part...');
-
-  promptInput.value = '';
-  submitButton.disabled = true;
-  setStatus(`Generating with ${payload.provider}:${payload.model}`, 'working');
-
-  try {
-    const result = await sendPrompt(payload);
-    latestCode = result.result || '';
-
-    loadingMessage.remove();
-    const meta = result.used_fallback
-      ? `${result.provider} - ${result.model} - automatic fallback used`
-      : `${result.provider} - ${result.model}`;
-    appendMessage('assistant', latestCode || 'No code generated.', meta);
-
-    renderReferences(result.retrieved || []);
-    renderValidation(result.validation || []);
-    codeOutput.textContent = latestCode || 'No code generated.';
-
-    conversationHistory.push({ role: 'user', content: prompt });
-    conversationHistory.push({ role: 'assistant', content: latestCode });
-
-    if (!allowFallbackInput.checked && payload.provider === 'ollama') {
-      setStatus(`Ready - Ollama used: ${result.model}`, 'success');
-    } else {
-      setStatus(
-        result.used_fallback
-          ? `Ready - fallback used: ${result.provider}:${result.model}`
-          : `Ready - generated with ${result.model}`,
-        'success'
-      );
-    }
-  } catch (error) {
-    loadingMessage.remove();
-    appendMessage('assistant', `Error: ${error.message}`, 'generation failed');
-    setStatus(error.message, 'error');
-  } finally {
-    submitButton.disabled = false;
-  }
+// Clear conversation
+clearBtn.addEventListener('click', () => {
+  history  = [];
+  lastCode = '';
+  chatWindow.innerHTML = `
+    <div class="welcome-state">
+      <div class="welcome-icon">⬡</div>
+      <div class="welcome-title">What would you like to design?</div>
+      <div class="welcome-body">
+        Describe any mechanical part to get parametric OpenSCAD instantly.
+        After generation just keep chatting to refine — change dimensions,
+        add features, or ask follow-up questions exactly as you would
+        in a normal conversation.
+      </div>
+      <div class="welcome-examples">
+        <span class="example-tag">Try: "change bore to 25 mm"</span>
+        <span class="example-tag">Try: "add chamfers to top edges"</span>
+        <span class="example-tag">Try: "increase wall thickness to 10 mm"</span>
+        <span class="example-tag">Try: "make the mounting holes M5"</span>
+      </div>
+    </div>`;
+  codeOutput.textContent   = '// Parametric OpenSCAD code will appear here.\n// Describe a part to get started, then keep chatting to refine it.';
+  codeFilename.textContent = 'no file yet';
+  copyBtn.disabled = downloadBtn.disabled = true;
+  referencesEl.className = validationEl.className = 'empty-state';
+  referencesEl.textContent = 'No retrieval results yet.';
+  validationEl.textContent = 'Checks appear after generation.';
+  setStatus('New conversation started.', 'success');
 });
 
-loadConfig().catch((error) => {
-  setStatus(error.message, 'error');
-  codeOutput.textContent = 'The app could not load backend configuration.';
+// ── Boot ─────────────────────────────────────────────────────────────
+submitBtn.disabled = true;
+loadConfig().catch(err => {
+  setStatus(err.message, 'error');
+  codeOutput.textContent = `// Could not load backend configuration.\n// ${err.message}`;
 });

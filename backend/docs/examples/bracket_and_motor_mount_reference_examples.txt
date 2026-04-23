@@ -1,0 +1,5006 @@
+OPENSCAD EXAMPLE VARIATIONS FOR BRACKET AND MOTOR MOUNT
+Source family: bracket_and_motor_mount_reference
+Purpose: Generated parametric OpenSCAD examples derived from the mechanical rules in the matching RAG document.
+Use: Treat these as implementation examples. Preserve user dimensions and design intent.
+Count: 250 examples.
+
+
+Example 001: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=36; leg_b=43; width=21; plate_t=4;
+slot_l=13; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_1(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_1();
+```
+
+Example 002: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=37; leg_b=43; width=22; plate_t=5;
+slot_l=14; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_2(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_2();
+```
+
+Example 003: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=38; leg_b=44; width=23; plate_t=6;
+slot_l=15; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_3(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_3();
+```
+
+Example 004: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=39; leg_b=44; width=24; plate_t=7;
+slot_l=16; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_4(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_4();
+```
+
+Example 005: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=40; leg_b=45; width=25; plate_t=3;
+slot_l=17; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_5(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_5();
+```
+
+Example 006: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=41; leg_b=45; width=26; plate_t=4;
+slot_l=18; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_6(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_6();
+```
+
+Example 007: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=42; leg_b=46; width=27; plate_t=5;
+slot_l=19; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_7(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_7();
+```
+
+Example 008: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=43; leg_b=46; width=28; plate_t=6;
+slot_l=20; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_8(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_8();
+```
+
+Example 009: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=44; leg_b=47; width=29; plate_t=7;
+slot_l=21; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_9(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_9();
+```
+
+Example 010: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=45; leg_b=47; width=30; plate_t=3;
+slot_l=22; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_10(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_10();
+```
+
+Example 011: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=46; leg_b=48; width=31; plate_t=4;
+slot_l=23; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_11(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_11();
+```
+
+Example 012: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=47; leg_b=48; width=32; plate_t=5;
+slot_l=12; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_12(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_12();
+```
+
+Example 013: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=48; leg_b=49; width=33; plate_t=6;
+slot_l=13; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_13(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_13();
+```
+
+Example 014: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=49; leg_b=49; width=34; plate_t=7;
+slot_l=14; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_14(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_14();
+```
+
+Example 015: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=50; leg_b=50; width=35; plate_t=3;
+slot_l=15; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_15(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_15();
+```
+
+Example 016: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=51; leg_b=50; width=36; plate_t=4;
+slot_l=16; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_16(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_16();
+```
+
+Example 017: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=52; leg_b=51; width=37; plate_t=5;
+slot_l=17; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_17(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_17();
+```
+
+Example 018: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=53; leg_b=51; width=38; plate_t=6;
+slot_l=18; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_18(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_18();
+```
+
+Example 019: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=54; leg_b=52; width=39; plate_t=7;
+slot_l=19; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_19(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_19();
+```
+
+Example 020: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=55; leg_b=52; width=20; plate_t=3;
+slot_l=20; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_20(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_20();
+```
+
+Example 021: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=56; leg_b=53; width=21; plate_t=4;
+slot_l=21; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_21(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_21();
+```
+
+Example 022: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=57; leg_b=53; width=22; plate_t=5;
+slot_l=22; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_22(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_22();
+```
+
+Example 023: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=58; leg_b=54; width=23; plate_t=6;
+slot_l=23; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_23(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_23();
+```
+
+Example 024: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=59; leg_b=54; width=24; plate_t=7;
+slot_l=12; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_24(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_24();
+```
+
+Example 025: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=60; leg_b=55; width=25; plate_t=3;
+slot_l=13; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_25(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_25();
+```
+
+Example 026: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=61; leg_b=55; width=26; plate_t=4;
+slot_l=14; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_26(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_26();
+```
+
+Example 027: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=62; leg_b=56; width=27; plate_t=5;
+slot_l=15; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_27(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_27();
+```
+
+Example 028: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=63; leg_b=56; width=28; plate_t=6;
+slot_l=16; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_28(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_28();
+```
+
+Example 029: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=64; leg_b=57; width=29; plate_t=7;
+slot_l=17; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_29(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_29();
+```
+
+Example 030: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=65; leg_b=57; width=30; plate_t=3;
+slot_l=18; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_30(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_30();
+```
+
+Example 031: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=66; leg_b=58; width=31; plate_t=4;
+slot_l=19; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_31(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_31();
+```
+
+Example 032: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=67; leg_b=58; width=32; plate_t=5;
+slot_l=20; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_32(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_32();
+```
+
+Example 033: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=68; leg_b=59; width=33; plate_t=6;
+slot_l=21; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_33(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_33();
+```
+
+Example 034: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=69; leg_b=59; width=34; plate_t=7;
+slot_l=22; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_34(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_34();
+```
+
+Example 035: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=70; leg_b=60; width=35; plate_t=3;
+slot_l=23; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_35(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_35();
+```
+
+Example 036: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=71; leg_b=60; width=36; plate_t=4;
+slot_l=12; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_36(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_36();
+```
+
+Example 037: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=72; leg_b=61; width=37; plate_t=5;
+slot_l=13; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_37(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_37();
+```
+
+Example 038: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=73; leg_b=61; width=38; plate_t=6;
+slot_l=14; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_38(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_38();
+```
+
+Example 039: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=74; leg_b=62; width=39; plate_t=7;
+slot_l=15; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_39(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_39();
+```
+
+Example 040: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=35; leg_b=42; width=20; plate_t=3;
+slot_l=16; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_40(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_40();
+```
+
+Example 041: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=36; leg_b=43; width=21; plate_t=4;
+slot_l=17; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_41(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_41();
+```
+
+Example 042: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=37; leg_b=43; width=22; plate_t=5;
+slot_l=18; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_42(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_42();
+```
+
+Example 043: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=38; leg_b=44; width=23; plate_t=6;
+slot_l=19; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_43(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_43();
+```
+
+Example 044: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=39; leg_b=44; width=24; plate_t=7;
+slot_l=20; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_44(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_44();
+```
+
+Example 045: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=40; leg_b=45; width=25; plate_t=3;
+slot_l=21; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_45(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_45();
+```
+
+Example 046: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=41; leg_b=45; width=26; plate_t=4;
+slot_l=22; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_46(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_46();
+```
+
+Example 047: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=42; leg_b=46; width=27; plate_t=5;
+slot_l=23; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_47(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_47();
+```
+
+Example 048: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=43; leg_b=46; width=28; plate_t=6;
+slot_l=12; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_48(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_48();
+```
+
+Example 049: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=44; leg_b=47; width=29; plate_t=7;
+slot_l=13; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_49(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_49();
+```
+
+Example 050: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=45; leg_b=47; width=30; plate_t=3;
+slot_l=14; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_50(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_50();
+```
+
+Example 051: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=46; leg_b=48; width=31; plate_t=4;
+slot_l=15; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_51(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_51();
+```
+
+Example 052: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=47; leg_b=48; width=32; plate_t=5;
+slot_l=16; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_52(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_52();
+```
+
+Example 053: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=48; leg_b=49; width=33; plate_t=6;
+slot_l=17; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_53(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_53();
+```
+
+Example 054: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=49; leg_b=49; width=34; plate_t=7;
+slot_l=18; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_54(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_54();
+```
+
+Example 055: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=50; leg_b=50; width=35; plate_t=3;
+slot_l=19; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_55(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_55();
+```
+
+Example 056: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=51; leg_b=50; width=36; plate_t=4;
+slot_l=20; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_56(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_56();
+```
+
+Example 057: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=52; leg_b=51; width=37; plate_t=5;
+slot_l=21; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_57(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_57();
+```
+
+Example 058: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=53; leg_b=51; width=38; plate_t=6;
+slot_l=22; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_58(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_58();
+```
+
+Example 059: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=54; leg_b=52; width=39; plate_t=7;
+slot_l=23; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_59(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_59();
+```
+
+Example 060: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=55; leg_b=52; width=20; plate_t=3;
+slot_l=12; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_60(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_60();
+```
+
+Example 061: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=56; leg_b=53; width=21; plate_t=4;
+slot_l=13; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_61(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_61();
+```
+
+Example 062: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=57; leg_b=53; width=22; plate_t=5;
+slot_l=14; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_62(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_62();
+```
+
+Example 063: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=58; leg_b=54; width=23; plate_t=6;
+slot_l=15; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_63(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_63();
+```
+
+Example 064: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=59; leg_b=54; width=24; plate_t=7;
+slot_l=16; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_64(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_64();
+```
+
+Example 065: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=60; leg_b=55; width=25; plate_t=3;
+slot_l=17; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_65(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_65();
+```
+
+Example 066: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=61; leg_b=55; width=26; plate_t=4;
+slot_l=18; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_66(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_66();
+```
+
+Example 067: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=62; leg_b=56; width=27; plate_t=5;
+slot_l=19; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_67(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_67();
+```
+
+Example 068: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=63; leg_b=56; width=28; plate_t=6;
+slot_l=20; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_68(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_68();
+```
+
+Example 069: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=64; leg_b=57; width=29; plate_t=7;
+slot_l=21; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_69(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_69();
+```
+
+Example 070: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=65; leg_b=57; width=30; plate_t=3;
+slot_l=22; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_70(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_70();
+```
+
+Example 071: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=66; leg_b=58; width=31; plate_t=4;
+slot_l=23; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_71(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_71();
+```
+
+Example 072: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=67; leg_b=58; width=32; plate_t=5;
+slot_l=12; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_72(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_72();
+```
+
+Example 073: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=68; leg_b=59; width=33; plate_t=6;
+slot_l=13; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_73(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_73();
+```
+
+Example 074: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=69; leg_b=59; width=34; plate_t=7;
+slot_l=14; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_74(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_74();
+```
+
+Example 075: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=70; leg_b=60; width=35; plate_t=3;
+slot_l=15; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_75(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_75();
+```
+
+Example 076: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=71; leg_b=60; width=36; plate_t=4;
+slot_l=16; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_76(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_76();
+```
+
+Example 077: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=72; leg_b=61; width=37; plate_t=5;
+slot_l=17; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_77(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_77();
+```
+
+Example 078: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=73; leg_b=61; width=38; plate_t=6;
+slot_l=18; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_78(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_78();
+```
+
+Example 079: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=74; leg_b=62; width=39; plate_t=7;
+slot_l=19; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_79(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_79();
+```
+
+Example 080: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=35; leg_b=42; width=20; plate_t=3;
+slot_l=20; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_80(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_80();
+```
+
+Example 081: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=36; leg_b=43; width=21; plate_t=4;
+slot_l=21; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_81(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_81();
+```
+
+Example 082: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=37; leg_b=43; width=22; plate_t=5;
+slot_l=22; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_82(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_82();
+```
+
+Example 083: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=38; leg_b=44; width=23; plate_t=6;
+slot_l=23; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_83(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_83();
+```
+
+Example 084: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=39; leg_b=44; width=24; plate_t=7;
+slot_l=12; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_84(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_84();
+```
+
+Example 085: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=40; leg_b=45; width=25; plate_t=3;
+slot_l=13; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_85(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_85();
+```
+
+Example 086: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=41; leg_b=45; width=26; plate_t=4;
+slot_l=14; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_86(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_86();
+```
+
+Example 087: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=42; leg_b=46; width=27; plate_t=5;
+slot_l=15; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_87(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_87();
+```
+
+Example 088: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=43; leg_b=46; width=28; plate_t=6;
+slot_l=16; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_88(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_88();
+```
+
+Example 089: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=44; leg_b=47; width=29; plate_t=7;
+slot_l=17; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_89(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_89();
+```
+
+Example 090: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=45; leg_b=47; width=30; plate_t=3;
+slot_l=18; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_90(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_90();
+```
+
+Example 091: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=46; leg_b=48; width=31; plate_t=4;
+slot_l=19; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_91(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_91();
+```
+
+Example 092: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=47; leg_b=48; width=32; plate_t=5;
+slot_l=20; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_92(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_92();
+```
+
+Example 093: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=48; leg_b=49; width=33; plate_t=6;
+slot_l=21; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_93(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_93();
+```
+
+Example 094: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=49; leg_b=49; width=34; plate_t=7;
+slot_l=22; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_94(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_94();
+```
+
+Example 095: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=50; leg_b=50; width=35; plate_t=3;
+slot_l=23; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_95(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_95();
+```
+
+Example 096: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=51; leg_b=50; width=36; plate_t=4;
+slot_l=12; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_96(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_96();
+```
+
+Example 097: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=52; leg_b=51; width=37; plate_t=5;
+slot_l=13; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_97(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_97();
+```
+
+Example 098: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=53; leg_b=51; width=38; plate_t=6;
+slot_l=14; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_98(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_98();
+```
+
+Example 099: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=54; leg_b=52; width=39; plate_t=7;
+slot_l=15; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_99(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_99();
+```
+
+Example 100: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=55; leg_b=52; width=20; plate_t=3;
+slot_l=16; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_100(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_100();
+```
+
+Example 101: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=56; leg_b=53; width=21; plate_t=4;
+slot_l=17; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_101(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_101();
+```
+
+Example 102: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=57; leg_b=53; width=22; plate_t=5;
+slot_l=18; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_102(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_102();
+```
+
+Example 103: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=58; leg_b=54; width=23; plate_t=6;
+slot_l=19; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_103(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_103();
+```
+
+Example 104: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=59; leg_b=54; width=24; plate_t=7;
+slot_l=20; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_104(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_104();
+```
+
+Example 105: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=60; leg_b=55; width=25; plate_t=3;
+slot_l=21; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_105(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_105();
+```
+
+Example 106: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=61; leg_b=55; width=26; plate_t=4;
+slot_l=22; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_106(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_106();
+```
+
+Example 107: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=62; leg_b=56; width=27; plate_t=5;
+slot_l=23; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_107(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_107();
+```
+
+Example 108: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=63; leg_b=56; width=28; plate_t=6;
+slot_l=12; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_108(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_108();
+```
+
+Example 109: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=64; leg_b=57; width=29; plate_t=7;
+slot_l=13; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_109(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_109();
+```
+
+Example 110: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=65; leg_b=57; width=30; plate_t=3;
+slot_l=14; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_110(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_110();
+```
+
+Example 111: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=66; leg_b=58; width=31; plate_t=4;
+slot_l=15; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_111(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_111();
+```
+
+Example 112: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=67; leg_b=58; width=32; plate_t=5;
+slot_l=16; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_112(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_112();
+```
+
+Example 113: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=68; leg_b=59; width=33; plate_t=6;
+slot_l=17; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_113(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_113();
+```
+
+Example 114: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=69; leg_b=59; width=34; plate_t=7;
+slot_l=18; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_114(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_114();
+```
+
+Example 115: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=70; leg_b=60; width=35; plate_t=3;
+slot_l=19; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_115(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_115();
+```
+
+Example 116: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=71; leg_b=60; width=36; plate_t=4;
+slot_l=20; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_116(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_116();
+```
+
+Example 117: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=72; leg_b=61; width=37; plate_t=5;
+slot_l=21; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_117(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_117();
+```
+
+Example 118: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=73; leg_b=61; width=38; plate_t=6;
+slot_l=22; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_118(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_118();
+```
+
+Example 119: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=74; leg_b=62; width=39; plate_t=7;
+slot_l=23; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_119(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_119();
+```
+
+Example 120: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=35; leg_b=42; width=20; plate_t=3;
+slot_l=12; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_120(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_120();
+```
+
+Example 121: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=36; leg_b=43; width=21; plate_t=4;
+slot_l=13; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_121(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_121();
+```
+
+Example 122: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=37; leg_b=43; width=22; plate_t=5;
+slot_l=14; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_122(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_122();
+```
+
+Example 123: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=38; leg_b=44; width=23; plate_t=6;
+slot_l=15; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_123(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_123();
+```
+
+Example 124: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=39; leg_b=44; width=24; plate_t=7;
+slot_l=16; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_124(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_124();
+```
+
+Example 125: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=40; leg_b=45; width=25; plate_t=3;
+slot_l=17; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_125(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_125();
+```
+
+Example 126: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=41; leg_b=45; width=26; plate_t=4;
+slot_l=18; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_126(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_126();
+```
+
+Example 127: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=42; leg_b=46; width=27; plate_t=5;
+slot_l=19; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_127(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_127();
+```
+
+Example 128: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=43; leg_b=46; width=28; plate_t=6;
+slot_l=20; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_128(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_128();
+```
+
+Example 129: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=44; leg_b=47; width=29; plate_t=7;
+slot_l=21; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_129(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_129();
+```
+
+Example 130: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=45; leg_b=47; width=30; plate_t=3;
+slot_l=22; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_130(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_130();
+```
+
+Example 131: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=46; leg_b=48; width=31; plate_t=4;
+slot_l=23; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_131(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_131();
+```
+
+Example 132: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=47; leg_b=48; width=32; plate_t=5;
+slot_l=12; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_132(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_132();
+```
+
+Example 133: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=48; leg_b=49; width=33; plate_t=6;
+slot_l=13; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_133(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_133();
+```
+
+Example 134: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=49; leg_b=49; width=34; plate_t=7;
+slot_l=14; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_134(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_134();
+```
+
+Example 135: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=50; leg_b=50; width=35; plate_t=3;
+slot_l=15; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_135(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_135();
+```
+
+Example 136: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=51; leg_b=50; width=36; plate_t=4;
+slot_l=16; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_136(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_136();
+```
+
+Example 137: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=52; leg_b=51; width=37; plate_t=5;
+slot_l=17; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_137(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_137();
+```
+
+Example 138: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=53; leg_b=51; width=38; plate_t=6;
+slot_l=18; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_138(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_138();
+```
+
+Example 139: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=54; leg_b=52; width=39; plate_t=7;
+slot_l=19; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_139(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_139();
+```
+
+Example 140: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=55; leg_b=52; width=20; plate_t=3;
+slot_l=20; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_140(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_140();
+```
+
+Example 141: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=56; leg_b=53; width=21; plate_t=4;
+slot_l=21; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_141(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_141();
+```
+
+Example 142: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=57; leg_b=53; width=22; plate_t=5;
+slot_l=22; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_142(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_142();
+```
+
+Example 143: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=58; leg_b=54; width=23; plate_t=6;
+slot_l=23; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_143(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_143();
+```
+
+Example 144: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=59; leg_b=54; width=24; plate_t=7;
+slot_l=12; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_144(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_144();
+```
+
+Example 145: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=60; leg_b=55; width=25; plate_t=3;
+slot_l=13; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_145(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_145();
+```
+
+Example 146: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=61; leg_b=55; width=26; plate_t=4;
+slot_l=14; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_146(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_146();
+```
+
+Example 147: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=62; leg_b=56; width=27; plate_t=5;
+slot_l=15; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_147(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_147();
+```
+
+Example 148: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=63; leg_b=56; width=28; plate_t=6;
+slot_l=16; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_148(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_148();
+```
+
+Example 149: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=64; leg_b=57; width=29; plate_t=7;
+slot_l=17; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_149(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_149();
+```
+
+Example 150: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=65; leg_b=57; width=30; plate_t=3;
+slot_l=18; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_150(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_150();
+```
+
+Example 151: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=66; leg_b=58; width=31; plate_t=4;
+slot_l=19; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_151(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_151();
+```
+
+Example 152: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=67; leg_b=58; width=32; plate_t=5;
+slot_l=20; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_152(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_152();
+```
+
+Example 153: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=68; leg_b=59; width=33; plate_t=6;
+slot_l=21; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_153(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_153();
+```
+
+Example 154: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=69; leg_b=59; width=34; plate_t=7;
+slot_l=22; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_154(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_154();
+```
+
+Example 155: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=70; leg_b=60; width=35; plate_t=3;
+slot_l=23; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_155(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_155();
+```
+
+Example 156: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=71; leg_b=60; width=36; plate_t=4;
+slot_l=12; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_156(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_156();
+```
+
+Example 157: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=72; leg_b=61; width=37; plate_t=5;
+slot_l=13; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_157(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_157();
+```
+
+Example 158: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=73; leg_b=61; width=38; plate_t=6;
+slot_l=14; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_158(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_158();
+```
+
+Example 159: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=74; leg_b=62; width=39; plate_t=7;
+slot_l=15; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_159(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_159();
+```
+
+Example 160: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=35; leg_b=42; width=20; plate_t=3;
+slot_l=16; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_160(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_160();
+```
+
+Example 161: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=36; leg_b=43; width=21; plate_t=4;
+slot_l=17; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_161(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_161();
+```
+
+Example 162: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=37; leg_b=43; width=22; plate_t=5;
+slot_l=18; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_162(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_162();
+```
+
+Example 163: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=38; leg_b=44; width=23; plate_t=6;
+slot_l=19; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_163(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_163();
+```
+
+Example 164: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=39; leg_b=44; width=24; plate_t=7;
+slot_l=20; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_164(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_164();
+```
+
+Example 165: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=40; leg_b=45; width=25; plate_t=3;
+slot_l=21; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_165(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_165();
+```
+
+Example 166: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=41; leg_b=45; width=26; plate_t=4;
+slot_l=22; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_166(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_166();
+```
+
+Example 167: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=42; leg_b=46; width=27; plate_t=5;
+slot_l=23; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_167(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_167();
+```
+
+Example 168: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=43; leg_b=46; width=28; plate_t=6;
+slot_l=12; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_168(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_168();
+```
+
+Example 169: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=44; leg_b=47; width=29; plate_t=7;
+slot_l=13; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_169(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_169();
+```
+
+Example 170: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=45; leg_b=47; width=30; plate_t=3;
+slot_l=14; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_170(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_170();
+```
+
+Example 171: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=46; leg_b=48; width=31; plate_t=4;
+slot_l=15; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_171(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_171();
+```
+
+Example 172: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=47; leg_b=48; width=32; plate_t=5;
+slot_l=16; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_172(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_172();
+```
+
+Example 173: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=48; leg_b=49; width=33; plate_t=6;
+slot_l=17; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_173(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_173();
+```
+
+Example 174: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=49; leg_b=49; width=34; plate_t=7;
+slot_l=18; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_174(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_174();
+```
+
+Example 175: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=50; leg_b=50; width=35; plate_t=3;
+slot_l=19; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_175(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_175();
+```
+
+Example 176: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=51; leg_b=50; width=36; plate_t=4;
+slot_l=20; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_176(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_176();
+```
+
+Example 177: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=52; leg_b=51; width=37; plate_t=5;
+slot_l=21; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_177(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_177();
+```
+
+Example 178: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=53; leg_b=51; width=38; plate_t=6;
+slot_l=22; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_178(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_178();
+```
+
+Example 179: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=54; leg_b=52; width=39; plate_t=7;
+slot_l=23; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_179(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_179();
+```
+
+Example 180: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=55; leg_b=52; width=20; plate_t=3;
+slot_l=12; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_180(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_180();
+```
+
+Example 181: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=56; leg_b=53; width=21; plate_t=4;
+slot_l=13; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_181(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_181();
+```
+
+Example 182: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=57; leg_b=53; width=22; plate_t=5;
+slot_l=14; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_182(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_182();
+```
+
+Example 183: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=58; leg_b=54; width=23; plate_t=6;
+slot_l=15; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_183(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_183();
+```
+
+Example 184: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=59; leg_b=54; width=24; plate_t=7;
+slot_l=16; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_184(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_184();
+```
+
+Example 185: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=60; leg_b=55; width=25; plate_t=3;
+slot_l=17; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_185(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_185();
+```
+
+Example 186: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=61; leg_b=55; width=26; plate_t=4;
+slot_l=18; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_186(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_186();
+```
+
+Example 187: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=62; leg_b=56; width=27; plate_t=5;
+slot_l=19; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_187(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_187();
+```
+
+Example 188: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=63; leg_b=56; width=28; plate_t=6;
+slot_l=20; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_188(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_188();
+```
+
+Example 189: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=64; leg_b=57; width=29; plate_t=7;
+slot_l=21; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_189(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_189();
+```
+
+Example 190: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=65; leg_b=57; width=30; plate_t=3;
+slot_l=22; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_190(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_190();
+```
+
+Example 191: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=66; leg_b=58; width=31; plate_t=4;
+slot_l=23; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_191(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_191();
+```
+
+Example 192: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=67; leg_b=58; width=32; plate_t=5;
+slot_l=12; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_192(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_192();
+```
+
+Example 193: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=68; leg_b=59; width=33; plate_t=6;
+slot_l=13; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_193(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_193();
+```
+
+Example 194: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=69; leg_b=59; width=34; plate_t=7;
+slot_l=14; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_194(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_194();
+```
+
+Example 195: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=70; leg_b=60; width=35; plate_t=3;
+slot_l=15; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_195(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_195();
+```
+
+Example 196: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=71; leg_b=60; width=36; plate_t=4;
+slot_l=16; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_196(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_196();
+```
+
+Example 197: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=72; leg_b=61; width=37; plate_t=5;
+slot_l=17; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_197(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_197();
+```
+
+Example 198: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=73; leg_b=61; width=38; plate_t=6;
+slot_l=18; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_198(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_198();
+```
+
+Example 199: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=74; leg_b=62; width=39; plate_t=7;
+slot_l=19; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_199(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_199();
+```
+
+Example 200: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=35; leg_b=42; width=20; plate_t=3;
+slot_l=20; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_200(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_200();
+```
+
+Example 201: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=36; leg_b=43; width=21; plate_t=4;
+slot_l=21; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_201(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_201();
+```
+
+Example 202: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=37; leg_b=43; width=22; plate_t=5;
+slot_l=22; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_202(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_202();
+```
+
+Example 203: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=38; leg_b=44; width=23; plate_t=6;
+slot_l=23; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_203(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_203();
+```
+
+Example 204: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=39; leg_b=44; width=24; plate_t=7;
+slot_l=12; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_204(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_204();
+```
+
+Example 205: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=40; leg_b=45; width=25; plate_t=3;
+slot_l=13; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_205(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_205();
+```
+
+Example 206: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=41; leg_b=45; width=26; plate_t=4;
+slot_l=14; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_206(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_206();
+```
+
+Example 207: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=42; leg_b=46; width=27; plate_t=5;
+slot_l=15; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_207(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_207();
+```
+
+Example 208: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=43; leg_b=46; width=28; plate_t=6;
+slot_l=16; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_208(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_208();
+```
+
+Example 209: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=44; leg_b=47; width=29; plate_t=7;
+slot_l=17; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_209(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_209();
+```
+
+Example 210: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=45; leg_b=47; width=30; plate_t=3;
+slot_l=18; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_210(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_210();
+```
+
+Example 211: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=46; leg_b=48; width=31; plate_t=4;
+slot_l=19; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_211(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_211();
+```
+
+Example 212: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=47; leg_b=48; width=32; plate_t=5;
+slot_l=20; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_212(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_212();
+```
+
+Example 213: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=48; leg_b=49; width=33; plate_t=6;
+slot_l=21; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_213(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_213();
+```
+
+Example 214: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=49; leg_b=49; width=34; plate_t=7;
+slot_l=22; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_214(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_214();
+```
+
+Example 215: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=50; leg_b=50; width=35; plate_t=3;
+slot_l=23; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_215(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_215();
+```
+
+Example 216: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=51; leg_b=50; width=36; plate_t=4;
+slot_l=12; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_216(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_216();
+```
+
+Example 217: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=52; leg_b=51; width=37; plate_t=5;
+slot_l=13; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_217(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_217();
+```
+
+Example 218: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=53; leg_b=51; width=38; plate_t=6;
+slot_l=14; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_218(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_218();
+```
+
+Example 219: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=54; leg_b=52; width=39; plate_t=7;
+slot_l=15; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_219(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_219();
+```
+
+Example 220: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=55; leg_b=52; width=20; plate_t=3;
+slot_l=16; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_220(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_220();
+```
+
+Example 221: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=56; leg_b=53; width=21; plate_t=4;
+slot_l=17; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_221(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_221();
+```
+
+Example 222: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=57; leg_b=53; width=22; plate_t=5;
+slot_l=18; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_222(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_222();
+```
+
+Example 223: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=58; leg_b=54; width=23; plate_t=6;
+slot_l=19; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_223(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_223();
+```
+
+Example 224: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=59; leg_b=54; width=24; plate_t=7;
+slot_l=20; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_224(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_224();
+```
+
+Example 225: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=60; leg_b=55; width=25; plate_t=3;
+slot_l=21; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_225(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_225();
+```
+
+Example 226: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=61; leg_b=55; width=26; plate_t=4;
+slot_l=22; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_226(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_226();
+```
+
+Example 227: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=62; leg_b=56; width=27; plate_t=5;
+slot_l=23; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_227(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_227();
+```
+
+Example 228: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=63; leg_b=56; width=28; plate_t=6;
+slot_l=12; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_228(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_228();
+```
+
+Example 229: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=64; leg_b=57; width=29; plate_t=7;
+slot_l=13; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_229(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_229();
+```
+
+Example 230: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=65; leg_b=57; width=30; plate_t=3;
+slot_l=14; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_230(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_230();
+```
+
+Example 231: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=66; leg_b=58; width=31; plate_t=4;
+slot_l=15; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_231(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_231();
+```
+
+Example 232: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=67; leg_b=58; width=32; plate_t=5;
+slot_l=16; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_232(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_232();
+```
+
+Example 233: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=68; leg_b=59; width=33; plate_t=6;
+slot_l=17; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_233(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_233();
+```
+
+Example 234: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=69; leg_b=59; width=34; plate_t=7;
+slot_l=18; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_234(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_234();
+```
+
+Example 235: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=70; leg_b=60; width=35; plate_t=3;
+slot_l=19; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_235(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_235();
+```
+
+Example 236: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=71; leg_b=60; width=36; plate_t=4;
+slot_l=20; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_236(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_236();
+```
+
+Example 237: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=72; leg_b=61; width=37; plate_t=5;
+slot_l=21; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_237(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_237();
+```
+
+Example 238: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=73; leg_b=61; width=38; plate_t=6;
+slot_l=22; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_238(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_238();
+```
+
+Example 239: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=74; leg_b=62; width=39; plate_t=7;
+slot_l=23; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_239(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_239();
+```
+
+Example 240: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=35; leg_b=42; width=20; plate_t=3;
+slot_l=12; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_240(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_240();
+```
+
+Example 241: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=36; leg_b=43; width=21; plate_t=4;
+slot_l=13; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_241(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_241();
+```
+
+Example 242: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=37; leg_b=43; width=22; plate_t=5;
+slot_l=14; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_242(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_242();
+```
+
+Example 243: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=38; leg_b=44; width=23; plate_t=6;
+slot_l=15; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_243(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_243();
+```
+
+Example 244: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=39; leg_b=44; width=24; plate_t=7;
+slot_l=16; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_244(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_244();
+```
+
+Example 245: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=40; leg_b=45; width=25; plate_t=3;
+slot_l=17; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_245(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_245();
+```
+
+Example 246: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=41; leg_b=45; width=26; plate_t=4;
+slot_l=18; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_246(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_246();
+```
+
+Example 247: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=42; leg_b=46; width=27; plate_t=5;
+slot_l=19; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_247(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_247();
+```
+
+Example 248: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=43; leg_b=46; width=28; plate_t=6;
+slot_l=20; slot_d=6.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_248(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_248();
+```
+
+Example 249: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=44; leg_b=47; width=29; plate_t=7;
+slot_l=21; slot_d=4.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_249(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_249();
+```
+
+Example 250: L bracket with slotted holes
+```scad
+$fn=96;
+leg_a=45; leg_b=47; width=30; plate_t=3;
+slot_l=22; slot_d=5.5; edge=8;
+module slot(len,d,h){hull(){translate([-len/2+d/2,0,0])cylinder(h=h,d=d,center=true);translate([len/2-d/2,0,0])cylinder(h=h,d=d,center=true);}}
+module part_250(){
+ difference(){
+  union(){
+   cube([leg_a,width,plate_t],center=true);
+   translate([-leg_a/2+plate_t/2,0,leg_b/2]) cube([plate_t,width,leg_b],center=true);
+   translate([-leg_a/2+plate_t,0,plate_t]) rotate([0,45,0]) cube([plate_t*1.5,width,plate_t*1.5],center=true);
+  }
+  translate([leg_a/5,0,0]) slot(slot_l,slot_d,plate_t+2);
+  translate([-leg_a/2+plate_t/2,0,leg_b/2]) rotate([0,90,0]) slot(slot_l,slot_d,plate_t+2);
+ }
+}
+part_250();
+```

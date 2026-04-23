@@ -1,0 +1,4006 @@
+OPENSCAD EXAMPLE VARIATIONS FOR SPUR GEAR
+Source family: gear_reference
+Purpose: Generated parametric OpenSCAD examples derived from the mechanical rules in the matching RAG document.
+Use: Treat these as implementation examples. Preserve user dimensions and design intent.
+Count: 250 examples.
+
+
+Example 001: simplified spur gear
+```scad
+$fn=96;
+tooth_count=13; module_size=1.25; thickness=7; bore_d=6;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_1(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_1();
+```
+
+Example 002: simplified spur gear
+```scad
+$fn=96;
+tooth_count=14; module_size=1.5; thickness=8; bore_d=7;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_2(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_2();
+```
+
+Example 003: simplified spur gear
+```scad
+$fn=96;
+tooth_count=15; module_size=1.75; thickness=9; bore_d=8;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_3(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_3();
+```
+
+Example 004: simplified spur gear
+```scad
+$fn=96;
+tooth_count=16; module_size=1.0; thickness=10; bore_d=9;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_4(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_4();
+```
+
+Example 005: simplified spur gear
+```scad
+$fn=96;
+tooth_count=17; module_size=1.25; thickness=11; bore_d=10;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_5(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_5();
+```
+
+Example 006: simplified spur gear
+```scad
+$fn=96;
+tooth_count=18; module_size=1.5; thickness=12; bore_d=11;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_6(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_6();
+```
+
+Example 007: simplified spur gear
+```scad
+$fn=96;
+tooth_count=19; module_size=1.75; thickness=13; bore_d=12;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_7(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_7();
+```
+
+Example 008: simplified spur gear
+```scad
+$fn=96;
+tooth_count=20; module_size=1.0; thickness=6; bore_d=13;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_8(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_8();
+```
+
+Example 009: simplified spur gear
+```scad
+$fn=96;
+tooth_count=21; module_size=1.25; thickness=7; bore_d=14;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_9(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_9();
+```
+
+Example 010: simplified spur gear
+```scad
+$fn=96;
+tooth_count=22; module_size=1.5; thickness=8; bore_d=15;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_10(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_10();
+```
+
+Example 011: simplified spur gear
+```scad
+$fn=96;
+tooth_count=23; module_size=1.75; thickness=9; bore_d=16;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_11(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_11();
+```
+
+Example 012: simplified spur gear
+```scad
+$fn=96;
+tooth_count=24; module_size=1.0; thickness=10; bore_d=5;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_12(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_12();
+```
+
+Example 013: simplified spur gear
+```scad
+$fn=96;
+tooth_count=25; module_size=1.25; thickness=11; bore_d=6;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_13(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_13();
+```
+
+Example 014: simplified spur gear
+```scad
+$fn=96;
+tooth_count=26; module_size=1.5; thickness=12; bore_d=7;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_14(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_14();
+```
+
+Example 015: simplified spur gear
+```scad
+$fn=96;
+tooth_count=27; module_size=1.75; thickness=13; bore_d=8;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_15(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_15();
+```
+
+Example 016: simplified spur gear
+```scad
+$fn=96;
+tooth_count=28; module_size=1.0; thickness=6; bore_d=9;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_16(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_16();
+```
+
+Example 017: simplified spur gear
+```scad
+$fn=96;
+tooth_count=29; module_size=1.25; thickness=7; bore_d=10;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_17(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_17();
+```
+
+Example 018: simplified spur gear
+```scad
+$fn=96;
+tooth_count=30; module_size=1.5; thickness=8; bore_d=11;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_18(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_18();
+```
+
+Example 019: simplified spur gear
+```scad
+$fn=96;
+tooth_count=31; module_size=1.75; thickness=9; bore_d=12;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_19(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_19();
+```
+
+Example 020: simplified spur gear
+```scad
+$fn=96;
+tooth_count=32; module_size=1.0; thickness=10; bore_d=13;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_20(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_20();
+```
+
+Example 021: simplified spur gear
+```scad
+$fn=96;
+tooth_count=33; module_size=1.25; thickness=11; bore_d=14;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_21(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_21();
+```
+
+Example 022: simplified spur gear
+```scad
+$fn=96;
+tooth_count=34; module_size=1.5; thickness=12; bore_d=15;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_22(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_22();
+```
+
+Example 023: simplified spur gear
+```scad
+$fn=96;
+tooth_count=35; module_size=1.75; thickness=13; bore_d=16;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_23(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_23();
+```
+
+Example 024: simplified spur gear
+```scad
+$fn=96;
+tooth_count=36; module_size=1.0; thickness=6; bore_d=5;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_24(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_24();
+```
+
+Example 025: simplified spur gear
+```scad
+$fn=96;
+tooth_count=37; module_size=1.25; thickness=7; bore_d=6;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_25(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_25();
+```
+
+Example 026: simplified spur gear
+```scad
+$fn=96;
+tooth_count=38; module_size=1.5; thickness=8; bore_d=7;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_26(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_26();
+```
+
+Example 027: simplified spur gear
+```scad
+$fn=96;
+tooth_count=39; module_size=1.75; thickness=9; bore_d=8;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_27(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_27();
+```
+
+Example 028: simplified spur gear
+```scad
+$fn=96;
+tooth_count=40; module_size=1.0; thickness=10; bore_d=9;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_28(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_28();
+```
+
+Example 029: simplified spur gear
+```scad
+$fn=96;
+tooth_count=41; module_size=1.25; thickness=11; bore_d=10;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_29(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_29();
+```
+
+Example 030: simplified spur gear
+```scad
+$fn=96;
+tooth_count=42; module_size=1.5; thickness=12; bore_d=11;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_30(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_30();
+```
+
+Example 031: simplified spur gear
+```scad
+$fn=96;
+tooth_count=43; module_size=1.75; thickness=13; bore_d=12;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_31(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_31();
+```
+
+Example 032: simplified spur gear
+```scad
+$fn=96;
+tooth_count=44; module_size=1.0; thickness=6; bore_d=13;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_32(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_32();
+```
+
+Example 033: simplified spur gear
+```scad
+$fn=96;
+tooth_count=45; module_size=1.25; thickness=7; bore_d=14;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_33(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_33();
+```
+
+Example 034: simplified spur gear
+```scad
+$fn=96;
+tooth_count=46; module_size=1.5; thickness=8; bore_d=15;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_34(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_34();
+```
+
+Example 035: simplified spur gear
+```scad
+$fn=96;
+tooth_count=47; module_size=1.75; thickness=9; bore_d=16;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_35(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_35();
+```
+
+Example 036: simplified spur gear
+```scad
+$fn=96;
+tooth_count=48; module_size=1.0; thickness=10; bore_d=5;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_36(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_36();
+```
+
+Example 037: simplified spur gear
+```scad
+$fn=96;
+tooth_count=49; module_size=1.25; thickness=11; bore_d=6;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_37(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_37();
+```
+
+Example 038: simplified spur gear
+```scad
+$fn=96;
+tooth_count=50; module_size=1.5; thickness=12; bore_d=7;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_38(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_38();
+```
+
+Example 039: simplified spur gear
+```scad
+$fn=96;
+tooth_count=51; module_size=1.75; thickness=13; bore_d=8;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_39(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_39();
+```
+
+Example 040: simplified spur gear
+```scad
+$fn=96;
+tooth_count=52; module_size=1.0; thickness=6; bore_d=9;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_40(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_40();
+```
+
+Example 041: simplified spur gear
+```scad
+$fn=96;
+tooth_count=53; module_size=1.25; thickness=7; bore_d=10;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_41(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_41();
+```
+
+Example 042: simplified spur gear
+```scad
+$fn=96;
+tooth_count=54; module_size=1.5; thickness=8; bore_d=11;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_42(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_42();
+```
+
+Example 043: simplified spur gear
+```scad
+$fn=96;
+tooth_count=55; module_size=1.75; thickness=9; bore_d=12;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_43(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_43();
+```
+
+Example 044: simplified spur gear
+```scad
+$fn=96;
+tooth_count=56; module_size=1.0; thickness=10; bore_d=13;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_44(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_44();
+```
+
+Example 045: simplified spur gear
+```scad
+$fn=96;
+tooth_count=57; module_size=1.25; thickness=11; bore_d=14;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_45(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_45();
+```
+
+Example 046: simplified spur gear
+```scad
+$fn=96;
+tooth_count=58; module_size=1.5; thickness=12; bore_d=15;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_46(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_46();
+```
+
+Example 047: simplified spur gear
+```scad
+$fn=96;
+tooth_count=59; module_size=1.75; thickness=13; bore_d=16;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_47(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_47();
+```
+
+Example 048: simplified spur gear
+```scad
+$fn=96;
+tooth_count=60; module_size=1.0; thickness=6; bore_d=5;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_48(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_48();
+```
+
+Example 049: simplified spur gear
+```scad
+$fn=96;
+tooth_count=61; module_size=1.25; thickness=7; bore_d=6;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_49(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_49();
+```
+
+Example 050: simplified spur gear
+```scad
+$fn=96;
+tooth_count=12; module_size=1.5; thickness=8; bore_d=7;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_50(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_50();
+```
+
+Example 051: simplified spur gear
+```scad
+$fn=96;
+tooth_count=13; module_size=1.75; thickness=9; bore_d=8;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_51(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_51();
+```
+
+Example 052: simplified spur gear
+```scad
+$fn=96;
+tooth_count=14; module_size=1.0; thickness=10; bore_d=9;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_52(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_52();
+```
+
+Example 053: simplified spur gear
+```scad
+$fn=96;
+tooth_count=15; module_size=1.25; thickness=11; bore_d=10;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_53(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_53();
+```
+
+Example 054: simplified spur gear
+```scad
+$fn=96;
+tooth_count=16; module_size=1.5; thickness=12; bore_d=11;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_54(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_54();
+```
+
+Example 055: simplified spur gear
+```scad
+$fn=96;
+tooth_count=17; module_size=1.75; thickness=13; bore_d=12;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_55(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_55();
+```
+
+Example 056: simplified spur gear
+```scad
+$fn=96;
+tooth_count=18; module_size=1.0; thickness=6; bore_d=13;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_56(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_56();
+```
+
+Example 057: simplified spur gear
+```scad
+$fn=96;
+tooth_count=19; module_size=1.25; thickness=7; bore_d=14;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_57(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_57();
+```
+
+Example 058: simplified spur gear
+```scad
+$fn=96;
+tooth_count=20; module_size=1.5; thickness=8; bore_d=15;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_58(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_58();
+```
+
+Example 059: simplified spur gear
+```scad
+$fn=96;
+tooth_count=21; module_size=1.75; thickness=9; bore_d=16;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_59(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_59();
+```
+
+Example 060: simplified spur gear
+```scad
+$fn=96;
+tooth_count=22; module_size=1.0; thickness=10; bore_d=5;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_60(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_60();
+```
+
+Example 061: simplified spur gear
+```scad
+$fn=96;
+tooth_count=23; module_size=1.25; thickness=11; bore_d=6;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_61(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_61();
+```
+
+Example 062: simplified spur gear
+```scad
+$fn=96;
+tooth_count=24; module_size=1.5; thickness=12; bore_d=7;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_62(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_62();
+```
+
+Example 063: simplified spur gear
+```scad
+$fn=96;
+tooth_count=25; module_size=1.75; thickness=13; bore_d=8;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_63(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_63();
+```
+
+Example 064: simplified spur gear
+```scad
+$fn=96;
+tooth_count=26; module_size=1.0; thickness=6; bore_d=9;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_64(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_64();
+```
+
+Example 065: simplified spur gear
+```scad
+$fn=96;
+tooth_count=27; module_size=1.25; thickness=7; bore_d=10;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_65(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_65();
+```
+
+Example 066: simplified spur gear
+```scad
+$fn=96;
+tooth_count=28; module_size=1.5; thickness=8; bore_d=11;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_66(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_66();
+```
+
+Example 067: simplified spur gear
+```scad
+$fn=96;
+tooth_count=29; module_size=1.75; thickness=9; bore_d=12;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_67(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_67();
+```
+
+Example 068: simplified spur gear
+```scad
+$fn=96;
+tooth_count=30; module_size=1.0; thickness=10; bore_d=13;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_68(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_68();
+```
+
+Example 069: simplified spur gear
+```scad
+$fn=96;
+tooth_count=31; module_size=1.25; thickness=11; bore_d=14;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_69(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_69();
+```
+
+Example 070: simplified spur gear
+```scad
+$fn=96;
+tooth_count=32; module_size=1.5; thickness=12; bore_d=15;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_70(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_70();
+```
+
+Example 071: simplified spur gear
+```scad
+$fn=96;
+tooth_count=33; module_size=1.75; thickness=13; bore_d=16;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_71(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_71();
+```
+
+Example 072: simplified spur gear
+```scad
+$fn=96;
+tooth_count=34; module_size=1.0; thickness=6; bore_d=5;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_72(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_72();
+```
+
+Example 073: simplified spur gear
+```scad
+$fn=96;
+tooth_count=35; module_size=1.25; thickness=7; bore_d=6;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_73(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_73();
+```
+
+Example 074: simplified spur gear
+```scad
+$fn=96;
+tooth_count=36; module_size=1.5; thickness=8; bore_d=7;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_74(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_74();
+```
+
+Example 075: simplified spur gear
+```scad
+$fn=96;
+tooth_count=37; module_size=1.75; thickness=9; bore_d=8;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_75(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_75();
+```
+
+Example 076: simplified spur gear
+```scad
+$fn=96;
+tooth_count=38; module_size=1.0; thickness=10; bore_d=9;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_76(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_76();
+```
+
+Example 077: simplified spur gear
+```scad
+$fn=96;
+tooth_count=39; module_size=1.25; thickness=11; bore_d=10;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_77(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_77();
+```
+
+Example 078: simplified spur gear
+```scad
+$fn=96;
+tooth_count=40; module_size=1.5; thickness=12; bore_d=11;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_78(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_78();
+```
+
+Example 079: simplified spur gear
+```scad
+$fn=96;
+tooth_count=41; module_size=1.75; thickness=13; bore_d=12;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_79(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_79();
+```
+
+Example 080: simplified spur gear
+```scad
+$fn=96;
+tooth_count=42; module_size=1.0; thickness=6; bore_d=13;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_80(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_80();
+```
+
+Example 081: simplified spur gear
+```scad
+$fn=96;
+tooth_count=43; module_size=1.25; thickness=7; bore_d=14;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_81(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_81();
+```
+
+Example 082: simplified spur gear
+```scad
+$fn=96;
+tooth_count=44; module_size=1.5; thickness=8; bore_d=15;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_82(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_82();
+```
+
+Example 083: simplified spur gear
+```scad
+$fn=96;
+tooth_count=45; module_size=1.75; thickness=9; bore_d=16;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_83(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_83();
+```
+
+Example 084: simplified spur gear
+```scad
+$fn=96;
+tooth_count=46; module_size=1.0; thickness=10; bore_d=5;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_84(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_84();
+```
+
+Example 085: simplified spur gear
+```scad
+$fn=96;
+tooth_count=47; module_size=1.25; thickness=11; bore_d=6;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_85(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_85();
+```
+
+Example 086: simplified spur gear
+```scad
+$fn=96;
+tooth_count=48; module_size=1.5; thickness=12; bore_d=7;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_86(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_86();
+```
+
+Example 087: simplified spur gear
+```scad
+$fn=96;
+tooth_count=49; module_size=1.75; thickness=13; bore_d=8;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_87(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_87();
+```
+
+Example 088: simplified spur gear
+```scad
+$fn=96;
+tooth_count=50; module_size=1.0; thickness=6; bore_d=9;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_88(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_88();
+```
+
+Example 089: simplified spur gear
+```scad
+$fn=96;
+tooth_count=51; module_size=1.25; thickness=7; bore_d=10;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_89(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_89();
+```
+
+Example 090: simplified spur gear
+```scad
+$fn=96;
+tooth_count=52; module_size=1.5; thickness=8; bore_d=11;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_90(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_90();
+```
+
+Example 091: simplified spur gear
+```scad
+$fn=96;
+tooth_count=53; module_size=1.75; thickness=9; bore_d=12;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_91(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_91();
+```
+
+Example 092: simplified spur gear
+```scad
+$fn=96;
+tooth_count=54; module_size=1.0; thickness=10; bore_d=13;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_92(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_92();
+```
+
+Example 093: simplified spur gear
+```scad
+$fn=96;
+tooth_count=55; module_size=1.25; thickness=11; bore_d=14;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_93(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_93();
+```
+
+Example 094: simplified spur gear
+```scad
+$fn=96;
+tooth_count=56; module_size=1.5; thickness=12; bore_d=15;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_94(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_94();
+```
+
+Example 095: simplified spur gear
+```scad
+$fn=96;
+tooth_count=57; module_size=1.75; thickness=13; bore_d=16;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_95(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_95();
+```
+
+Example 096: simplified spur gear
+```scad
+$fn=96;
+tooth_count=58; module_size=1.0; thickness=6; bore_d=5;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_96(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_96();
+```
+
+Example 097: simplified spur gear
+```scad
+$fn=96;
+tooth_count=59; module_size=1.25; thickness=7; bore_d=6;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_97(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_97();
+```
+
+Example 098: simplified spur gear
+```scad
+$fn=96;
+tooth_count=60; module_size=1.5; thickness=8; bore_d=7;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_98(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_98();
+```
+
+Example 099: simplified spur gear
+```scad
+$fn=96;
+tooth_count=61; module_size=1.75; thickness=9; bore_d=8;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_99(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_99();
+```
+
+Example 100: simplified spur gear
+```scad
+$fn=96;
+tooth_count=12; module_size=1.0; thickness=10; bore_d=9;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_100(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_100();
+```
+
+Example 101: simplified spur gear
+```scad
+$fn=96;
+tooth_count=13; module_size=1.25; thickness=11; bore_d=10;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_101(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_101();
+```
+
+Example 102: simplified spur gear
+```scad
+$fn=96;
+tooth_count=14; module_size=1.5; thickness=12; bore_d=11;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_102(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_102();
+```
+
+Example 103: simplified spur gear
+```scad
+$fn=96;
+tooth_count=15; module_size=1.75; thickness=13; bore_d=12;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_103(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_103();
+```
+
+Example 104: simplified spur gear
+```scad
+$fn=96;
+tooth_count=16; module_size=1.0; thickness=6; bore_d=13;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_104(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_104();
+```
+
+Example 105: simplified spur gear
+```scad
+$fn=96;
+tooth_count=17; module_size=1.25; thickness=7; bore_d=14;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_105(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_105();
+```
+
+Example 106: simplified spur gear
+```scad
+$fn=96;
+tooth_count=18; module_size=1.5; thickness=8; bore_d=15;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_106(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_106();
+```
+
+Example 107: simplified spur gear
+```scad
+$fn=96;
+tooth_count=19; module_size=1.75; thickness=9; bore_d=16;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_107(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_107();
+```
+
+Example 108: simplified spur gear
+```scad
+$fn=96;
+tooth_count=20; module_size=1.0; thickness=10; bore_d=5;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_108(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_108();
+```
+
+Example 109: simplified spur gear
+```scad
+$fn=96;
+tooth_count=21; module_size=1.25; thickness=11; bore_d=6;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_109(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_109();
+```
+
+Example 110: simplified spur gear
+```scad
+$fn=96;
+tooth_count=22; module_size=1.5; thickness=12; bore_d=7;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_110(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_110();
+```
+
+Example 111: simplified spur gear
+```scad
+$fn=96;
+tooth_count=23; module_size=1.75; thickness=13; bore_d=8;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_111(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_111();
+```
+
+Example 112: simplified spur gear
+```scad
+$fn=96;
+tooth_count=24; module_size=1.0; thickness=6; bore_d=9;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_112(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_112();
+```
+
+Example 113: simplified spur gear
+```scad
+$fn=96;
+tooth_count=25; module_size=1.25; thickness=7; bore_d=10;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_113(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_113();
+```
+
+Example 114: simplified spur gear
+```scad
+$fn=96;
+tooth_count=26; module_size=1.5; thickness=8; bore_d=11;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_114(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_114();
+```
+
+Example 115: simplified spur gear
+```scad
+$fn=96;
+tooth_count=27; module_size=1.75; thickness=9; bore_d=12;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_115(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_115();
+```
+
+Example 116: simplified spur gear
+```scad
+$fn=96;
+tooth_count=28; module_size=1.0; thickness=10; bore_d=13;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_116(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_116();
+```
+
+Example 117: simplified spur gear
+```scad
+$fn=96;
+tooth_count=29; module_size=1.25; thickness=11; bore_d=14;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_117(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_117();
+```
+
+Example 118: simplified spur gear
+```scad
+$fn=96;
+tooth_count=30; module_size=1.5; thickness=12; bore_d=15;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_118(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_118();
+```
+
+Example 119: simplified spur gear
+```scad
+$fn=96;
+tooth_count=31; module_size=1.75; thickness=13; bore_d=16;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_119(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_119();
+```
+
+Example 120: simplified spur gear
+```scad
+$fn=96;
+tooth_count=32; module_size=1.0; thickness=6; bore_d=5;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_120(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_120();
+```
+
+Example 121: simplified spur gear
+```scad
+$fn=96;
+tooth_count=33; module_size=1.25; thickness=7; bore_d=6;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_121(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_121();
+```
+
+Example 122: simplified spur gear
+```scad
+$fn=96;
+tooth_count=34; module_size=1.5; thickness=8; bore_d=7;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_122(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_122();
+```
+
+Example 123: simplified spur gear
+```scad
+$fn=96;
+tooth_count=35; module_size=1.75; thickness=9; bore_d=8;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_123(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_123();
+```
+
+Example 124: simplified spur gear
+```scad
+$fn=96;
+tooth_count=36; module_size=1.0; thickness=10; bore_d=9;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_124(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_124();
+```
+
+Example 125: simplified spur gear
+```scad
+$fn=96;
+tooth_count=37; module_size=1.25; thickness=11; bore_d=10;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_125(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_125();
+```
+
+Example 126: simplified spur gear
+```scad
+$fn=96;
+tooth_count=38; module_size=1.5; thickness=12; bore_d=11;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_126(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_126();
+```
+
+Example 127: simplified spur gear
+```scad
+$fn=96;
+tooth_count=39; module_size=1.75; thickness=13; bore_d=12;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_127(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_127();
+```
+
+Example 128: simplified spur gear
+```scad
+$fn=96;
+tooth_count=40; module_size=1.0; thickness=6; bore_d=13;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_128(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_128();
+```
+
+Example 129: simplified spur gear
+```scad
+$fn=96;
+tooth_count=41; module_size=1.25; thickness=7; bore_d=14;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_129(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_129();
+```
+
+Example 130: simplified spur gear
+```scad
+$fn=96;
+tooth_count=42; module_size=1.5; thickness=8; bore_d=15;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_130(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_130();
+```
+
+Example 131: simplified spur gear
+```scad
+$fn=96;
+tooth_count=43; module_size=1.75; thickness=9; bore_d=16;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_131(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_131();
+```
+
+Example 132: simplified spur gear
+```scad
+$fn=96;
+tooth_count=44; module_size=1.0; thickness=10; bore_d=5;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_132(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_132();
+```
+
+Example 133: simplified spur gear
+```scad
+$fn=96;
+tooth_count=45; module_size=1.25; thickness=11; bore_d=6;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_133(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_133();
+```
+
+Example 134: simplified spur gear
+```scad
+$fn=96;
+tooth_count=46; module_size=1.5; thickness=12; bore_d=7;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_134(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_134();
+```
+
+Example 135: simplified spur gear
+```scad
+$fn=96;
+tooth_count=47; module_size=1.75; thickness=13; bore_d=8;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_135(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_135();
+```
+
+Example 136: simplified spur gear
+```scad
+$fn=96;
+tooth_count=48; module_size=1.0; thickness=6; bore_d=9;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_136(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_136();
+```
+
+Example 137: simplified spur gear
+```scad
+$fn=96;
+tooth_count=49; module_size=1.25; thickness=7; bore_d=10;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_137(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_137();
+```
+
+Example 138: simplified spur gear
+```scad
+$fn=96;
+tooth_count=50; module_size=1.5; thickness=8; bore_d=11;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_138(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_138();
+```
+
+Example 139: simplified spur gear
+```scad
+$fn=96;
+tooth_count=51; module_size=1.75; thickness=9; bore_d=12;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_139(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_139();
+```
+
+Example 140: simplified spur gear
+```scad
+$fn=96;
+tooth_count=52; module_size=1.0; thickness=10; bore_d=13;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_140(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_140();
+```
+
+Example 141: simplified spur gear
+```scad
+$fn=96;
+tooth_count=53; module_size=1.25; thickness=11; bore_d=14;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_141(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_141();
+```
+
+Example 142: simplified spur gear
+```scad
+$fn=96;
+tooth_count=54; module_size=1.5; thickness=12; bore_d=15;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_142(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_142();
+```
+
+Example 143: simplified spur gear
+```scad
+$fn=96;
+tooth_count=55; module_size=1.75; thickness=13; bore_d=16;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_143(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_143();
+```
+
+Example 144: simplified spur gear
+```scad
+$fn=96;
+tooth_count=56; module_size=1.0; thickness=6; bore_d=5;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_144(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_144();
+```
+
+Example 145: simplified spur gear
+```scad
+$fn=96;
+tooth_count=57; module_size=1.25; thickness=7; bore_d=6;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_145(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_145();
+```
+
+Example 146: simplified spur gear
+```scad
+$fn=96;
+tooth_count=58; module_size=1.5; thickness=8; bore_d=7;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_146(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_146();
+```
+
+Example 147: simplified spur gear
+```scad
+$fn=96;
+tooth_count=59; module_size=1.75; thickness=9; bore_d=8;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_147(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_147();
+```
+
+Example 148: simplified spur gear
+```scad
+$fn=96;
+tooth_count=60; module_size=1.0; thickness=10; bore_d=9;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_148(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_148();
+```
+
+Example 149: simplified spur gear
+```scad
+$fn=96;
+tooth_count=61; module_size=1.25; thickness=11; bore_d=10;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_149(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_149();
+```
+
+Example 150: simplified spur gear
+```scad
+$fn=96;
+tooth_count=12; module_size=1.5; thickness=12; bore_d=11;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_150(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_150();
+```
+
+Example 151: simplified spur gear
+```scad
+$fn=96;
+tooth_count=13; module_size=1.75; thickness=13; bore_d=12;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_151(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_151();
+```
+
+Example 152: simplified spur gear
+```scad
+$fn=96;
+tooth_count=14; module_size=1.0; thickness=6; bore_d=13;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_152(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_152();
+```
+
+Example 153: simplified spur gear
+```scad
+$fn=96;
+tooth_count=15; module_size=1.25; thickness=7; bore_d=14;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_153(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_153();
+```
+
+Example 154: simplified spur gear
+```scad
+$fn=96;
+tooth_count=16; module_size=1.5; thickness=8; bore_d=15;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_154(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_154();
+```
+
+Example 155: simplified spur gear
+```scad
+$fn=96;
+tooth_count=17; module_size=1.75; thickness=9; bore_d=16;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_155(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_155();
+```
+
+Example 156: simplified spur gear
+```scad
+$fn=96;
+tooth_count=18; module_size=1.0; thickness=10; bore_d=5;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_156(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_156();
+```
+
+Example 157: simplified spur gear
+```scad
+$fn=96;
+tooth_count=19; module_size=1.25; thickness=11; bore_d=6;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_157(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_157();
+```
+
+Example 158: simplified spur gear
+```scad
+$fn=96;
+tooth_count=20; module_size=1.5; thickness=12; bore_d=7;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_158(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_158();
+```
+
+Example 159: simplified spur gear
+```scad
+$fn=96;
+tooth_count=21; module_size=1.75; thickness=13; bore_d=8;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_159(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_159();
+```
+
+Example 160: simplified spur gear
+```scad
+$fn=96;
+tooth_count=22; module_size=1.0; thickness=6; bore_d=9;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_160(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_160();
+```
+
+Example 161: simplified spur gear
+```scad
+$fn=96;
+tooth_count=23; module_size=1.25; thickness=7; bore_d=10;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_161(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_161();
+```
+
+Example 162: simplified spur gear
+```scad
+$fn=96;
+tooth_count=24; module_size=1.5; thickness=8; bore_d=11;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_162(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_162();
+```
+
+Example 163: simplified spur gear
+```scad
+$fn=96;
+tooth_count=25; module_size=1.75; thickness=9; bore_d=12;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_163(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_163();
+```
+
+Example 164: simplified spur gear
+```scad
+$fn=96;
+tooth_count=26; module_size=1.0; thickness=10; bore_d=13;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_164(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_164();
+```
+
+Example 165: simplified spur gear
+```scad
+$fn=96;
+tooth_count=27; module_size=1.25; thickness=11; bore_d=14;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_165(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_165();
+```
+
+Example 166: simplified spur gear
+```scad
+$fn=96;
+tooth_count=28; module_size=1.5; thickness=12; bore_d=15;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_166(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_166();
+```
+
+Example 167: simplified spur gear
+```scad
+$fn=96;
+tooth_count=29; module_size=1.75; thickness=13; bore_d=16;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_167(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_167();
+```
+
+Example 168: simplified spur gear
+```scad
+$fn=96;
+tooth_count=30; module_size=1.0; thickness=6; bore_d=5;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_168(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_168();
+```
+
+Example 169: simplified spur gear
+```scad
+$fn=96;
+tooth_count=31; module_size=1.25; thickness=7; bore_d=6;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_169(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_169();
+```
+
+Example 170: simplified spur gear
+```scad
+$fn=96;
+tooth_count=32; module_size=1.5; thickness=8; bore_d=7;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_170(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_170();
+```
+
+Example 171: simplified spur gear
+```scad
+$fn=96;
+tooth_count=33; module_size=1.75; thickness=9; bore_d=8;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_171(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_171();
+```
+
+Example 172: simplified spur gear
+```scad
+$fn=96;
+tooth_count=34; module_size=1.0; thickness=10; bore_d=9;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_172(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_172();
+```
+
+Example 173: simplified spur gear
+```scad
+$fn=96;
+tooth_count=35; module_size=1.25; thickness=11; bore_d=10;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_173(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_173();
+```
+
+Example 174: simplified spur gear
+```scad
+$fn=96;
+tooth_count=36; module_size=1.5; thickness=12; bore_d=11;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_174(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_174();
+```
+
+Example 175: simplified spur gear
+```scad
+$fn=96;
+tooth_count=37; module_size=1.75; thickness=13; bore_d=12;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_175(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_175();
+```
+
+Example 176: simplified spur gear
+```scad
+$fn=96;
+tooth_count=38; module_size=1.0; thickness=6; bore_d=13;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_176(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_176();
+```
+
+Example 177: simplified spur gear
+```scad
+$fn=96;
+tooth_count=39; module_size=1.25; thickness=7; bore_d=14;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_177(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_177();
+```
+
+Example 178: simplified spur gear
+```scad
+$fn=96;
+tooth_count=40; module_size=1.5; thickness=8; bore_d=15;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_178(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_178();
+```
+
+Example 179: simplified spur gear
+```scad
+$fn=96;
+tooth_count=41; module_size=1.75; thickness=9; bore_d=16;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_179(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_179();
+```
+
+Example 180: simplified spur gear
+```scad
+$fn=96;
+tooth_count=42; module_size=1.0; thickness=10; bore_d=5;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_180(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_180();
+```
+
+Example 181: simplified spur gear
+```scad
+$fn=96;
+tooth_count=43; module_size=1.25; thickness=11; bore_d=6;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_181(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_181();
+```
+
+Example 182: simplified spur gear
+```scad
+$fn=96;
+tooth_count=44; module_size=1.5; thickness=12; bore_d=7;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_182(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_182();
+```
+
+Example 183: simplified spur gear
+```scad
+$fn=96;
+tooth_count=45; module_size=1.75; thickness=13; bore_d=8;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_183(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_183();
+```
+
+Example 184: simplified spur gear
+```scad
+$fn=96;
+tooth_count=46; module_size=1.0; thickness=6; bore_d=9;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_184(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_184();
+```
+
+Example 185: simplified spur gear
+```scad
+$fn=96;
+tooth_count=47; module_size=1.25; thickness=7; bore_d=10;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_185(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_185();
+```
+
+Example 186: simplified spur gear
+```scad
+$fn=96;
+tooth_count=48; module_size=1.5; thickness=8; bore_d=11;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_186(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_186();
+```
+
+Example 187: simplified spur gear
+```scad
+$fn=96;
+tooth_count=49; module_size=1.75; thickness=9; bore_d=12;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_187(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_187();
+```
+
+Example 188: simplified spur gear
+```scad
+$fn=96;
+tooth_count=50; module_size=1.0; thickness=10; bore_d=13;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_188(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_188();
+```
+
+Example 189: simplified spur gear
+```scad
+$fn=96;
+tooth_count=51; module_size=1.25; thickness=11; bore_d=14;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_189(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_189();
+```
+
+Example 190: simplified spur gear
+```scad
+$fn=96;
+tooth_count=52; module_size=1.5; thickness=12; bore_d=15;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_190(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_190();
+```
+
+Example 191: simplified spur gear
+```scad
+$fn=96;
+tooth_count=53; module_size=1.75; thickness=13; bore_d=16;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_191(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_191();
+```
+
+Example 192: simplified spur gear
+```scad
+$fn=96;
+tooth_count=54; module_size=1.0; thickness=6; bore_d=5;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_192(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_192();
+```
+
+Example 193: simplified spur gear
+```scad
+$fn=96;
+tooth_count=55; module_size=1.25; thickness=7; bore_d=6;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_193(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_193();
+```
+
+Example 194: simplified spur gear
+```scad
+$fn=96;
+tooth_count=56; module_size=1.5; thickness=8; bore_d=7;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_194(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_194();
+```
+
+Example 195: simplified spur gear
+```scad
+$fn=96;
+tooth_count=57; module_size=1.75; thickness=9; bore_d=8;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_195(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_195();
+```
+
+Example 196: simplified spur gear
+```scad
+$fn=96;
+tooth_count=58; module_size=1.0; thickness=10; bore_d=9;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_196(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_196();
+```
+
+Example 197: simplified spur gear
+```scad
+$fn=96;
+tooth_count=59; module_size=1.25; thickness=11; bore_d=10;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_197(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_197();
+```
+
+Example 198: simplified spur gear
+```scad
+$fn=96;
+tooth_count=60; module_size=1.5; thickness=12; bore_d=11;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_198(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_198();
+```
+
+Example 199: simplified spur gear
+```scad
+$fn=96;
+tooth_count=61; module_size=1.75; thickness=13; bore_d=12;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_199(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_199();
+```
+
+Example 200: simplified spur gear
+```scad
+$fn=96;
+tooth_count=12; module_size=1.0; thickness=6; bore_d=13;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_200(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_200();
+```
+
+Example 201: simplified spur gear
+```scad
+$fn=96;
+tooth_count=13; module_size=1.25; thickness=7; bore_d=14;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_201(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_201();
+```
+
+Example 202: simplified spur gear
+```scad
+$fn=96;
+tooth_count=14; module_size=1.5; thickness=8; bore_d=15;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_202(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_202();
+```
+
+Example 203: simplified spur gear
+```scad
+$fn=96;
+tooth_count=15; module_size=1.75; thickness=9; bore_d=16;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_203(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_203();
+```
+
+Example 204: simplified spur gear
+```scad
+$fn=96;
+tooth_count=16; module_size=1.0; thickness=10; bore_d=5;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_204(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_204();
+```
+
+Example 205: simplified spur gear
+```scad
+$fn=96;
+tooth_count=17; module_size=1.25; thickness=11; bore_d=6;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_205(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_205();
+```
+
+Example 206: simplified spur gear
+```scad
+$fn=96;
+tooth_count=18; module_size=1.5; thickness=12; bore_d=7;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_206(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_206();
+```
+
+Example 207: simplified spur gear
+```scad
+$fn=96;
+tooth_count=19; module_size=1.75; thickness=13; bore_d=8;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_207(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_207();
+```
+
+Example 208: simplified spur gear
+```scad
+$fn=96;
+tooth_count=20; module_size=1.0; thickness=6; bore_d=9;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_208(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_208();
+```
+
+Example 209: simplified spur gear
+```scad
+$fn=96;
+tooth_count=21; module_size=1.25; thickness=7; bore_d=10;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_209(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_209();
+```
+
+Example 210: simplified spur gear
+```scad
+$fn=96;
+tooth_count=22; module_size=1.5; thickness=8; bore_d=11;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_210(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_210();
+```
+
+Example 211: simplified spur gear
+```scad
+$fn=96;
+tooth_count=23; module_size=1.75; thickness=9; bore_d=12;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_211(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_211();
+```
+
+Example 212: simplified spur gear
+```scad
+$fn=96;
+tooth_count=24; module_size=1.0; thickness=10; bore_d=13;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_212(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_212();
+```
+
+Example 213: simplified spur gear
+```scad
+$fn=96;
+tooth_count=25; module_size=1.25; thickness=11; bore_d=14;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_213(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_213();
+```
+
+Example 214: simplified spur gear
+```scad
+$fn=96;
+tooth_count=26; module_size=1.5; thickness=12; bore_d=15;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_214(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_214();
+```
+
+Example 215: simplified spur gear
+```scad
+$fn=96;
+tooth_count=27; module_size=1.75; thickness=13; bore_d=16;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_215(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_215();
+```
+
+Example 216: simplified spur gear
+```scad
+$fn=96;
+tooth_count=28; module_size=1.0; thickness=6; bore_d=5;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_216(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_216();
+```
+
+Example 217: simplified spur gear
+```scad
+$fn=96;
+tooth_count=29; module_size=1.25; thickness=7; bore_d=6;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_217(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_217();
+```
+
+Example 218: simplified spur gear
+```scad
+$fn=96;
+tooth_count=30; module_size=1.5; thickness=8; bore_d=7;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_218(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_218();
+```
+
+Example 219: simplified spur gear
+```scad
+$fn=96;
+tooth_count=31; module_size=1.75; thickness=9; bore_d=8;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_219(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_219();
+```
+
+Example 220: simplified spur gear
+```scad
+$fn=96;
+tooth_count=32; module_size=1.0; thickness=10; bore_d=9;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_220(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_220();
+```
+
+Example 221: simplified spur gear
+```scad
+$fn=96;
+tooth_count=33; module_size=1.25; thickness=11; bore_d=10;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_221(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_221();
+```
+
+Example 222: simplified spur gear
+```scad
+$fn=96;
+tooth_count=34; module_size=1.5; thickness=12; bore_d=11;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_222(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_222();
+```
+
+Example 223: simplified spur gear
+```scad
+$fn=96;
+tooth_count=35; module_size=1.75; thickness=13; bore_d=12;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_223(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_223();
+```
+
+Example 224: simplified spur gear
+```scad
+$fn=96;
+tooth_count=36; module_size=1.0; thickness=6; bore_d=13;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_224(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_224();
+```
+
+Example 225: simplified spur gear
+```scad
+$fn=96;
+tooth_count=37; module_size=1.25; thickness=7; bore_d=14;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_225(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_225();
+```
+
+Example 226: simplified spur gear
+```scad
+$fn=96;
+tooth_count=38; module_size=1.5; thickness=8; bore_d=15;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_226(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_226();
+```
+
+Example 227: simplified spur gear
+```scad
+$fn=96;
+tooth_count=39; module_size=1.75; thickness=9; bore_d=16;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_227(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_227();
+```
+
+Example 228: simplified spur gear
+```scad
+$fn=96;
+tooth_count=40; module_size=1.0; thickness=10; bore_d=5;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_228(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_228();
+```
+
+Example 229: simplified spur gear
+```scad
+$fn=96;
+tooth_count=41; module_size=1.25; thickness=11; bore_d=6;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_229(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_229();
+```
+
+Example 230: simplified spur gear
+```scad
+$fn=96;
+tooth_count=42; module_size=1.5; thickness=12; bore_d=7;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_230(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_230();
+```
+
+Example 231: simplified spur gear
+```scad
+$fn=96;
+tooth_count=43; module_size=1.75; thickness=13; bore_d=8;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_231(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_231();
+```
+
+Example 232: simplified spur gear
+```scad
+$fn=96;
+tooth_count=44; module_size=1.0; thickness=6; bore_d=9;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_232(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_232();
+```
+
+Example 233: simplified spur gear
+```scad
+$fn=96;
+tooth_count=45; module_size=1.25; thickness=7; bore_d=10;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_233(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_233();
+```
+
+Example 234: simplified spur gear
+```scad
+$fn=96;
+tooth_count=46; module_size=1.5; thickness=8; bore_d=11;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_234(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_234();
+```
+
+Example 235: simplified spur gear
+```scad
+$fn=96;
+tooth_count=47; module_size=1.75; thickness=9; bore_d=12;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_235(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_235();
+```
+
+Example 236: simplified spur gear
+```scad
+$fn=96;
+tooth_count=48; module_size=1.0; thickness=10; bore_d=13;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_236(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_236();
+```
+
+Example 237: simplified spur gear
+```scad
+$fn=96;
+tooth_count=49; module_size=1.25; thickness=11; bore_d=14;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_237(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_237();
+```
+
+Example 238: simplified spur gear
+```scad
+$fn=96;
+tooth_count=50; module_size=1.5; thickness=12; bore_d=15;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_238(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_238();
+```
+
+Example 239: simplified spur gear
+```scad
+$fn=96;
+tooth_count=51; module_size=1.75; thickness=13; bore_d=16;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_239(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_239();
+```
+
+Example 240: simplified spur gear
+```scad
+$fn=96;
+tooth_count=52; module_size=1.0; thickness=6; bore_d=5;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_240(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_240();
+```
+
+Example 241: simplified spur gear
+```scad
+$fn=96;
+tooth_count=53; module_size=1.25; thickness=7; bore_d=6;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_241(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_241();
+```
+
+Example 242: simplified spur gear
+```scad
+$fn=96;
+tooth_count=54; module_size=1.5; thickness=8; bore_d=7;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_242(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_242();
+```
+
+Example 243: simplified spur gear
+```scad
+$fn=96;
+tooth_count=55; module_size=1.75; thickness=9; bore_d=8;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_243(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_243();
+```
+
+Example 244: simplified spur gear
+```scad
+$fn=96;
+tooth_count=56; module_size=1.0; thickness=10; bore_d=9;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_244(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_244();
+```
+
+Example 245: simplified spur gear
+```scad
+$fn=96;
+tooth_count=57; module_size=1.25; thickness=11; bore_d=10;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_245(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_245();
+```
+
+Example 246: simplified spur gear
+```scad
+$fn=96;
+tooth_count=58; module_size=1.5; thickness=12; bore_d=11;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_246(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_246();
+```
+
+Example 247: simplified spur gear
+```scad
+$fn=96;
+tooth_count=59; module_size=1.75; thickness=13; bore_d=12;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_247(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_247();
+```
+
+Example 248: simplified spur gear
+```scad
+$fn=96;
+tooth_count=60; module_size=1.0; thickness=6; bore_d=13;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_248(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_248();
+```
+
+Example 249: simplified spur gear
+```scad
+$fn=96;
+tooth_count=61; module_size=1.25; thickness=7; bore_d=14;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_249(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_249();
+```
+
+Example 250: simplified spur gear
+```scad
+$fn=96;
+tooth_count=12; module_size=1.5; thickness=8; bore_d=15;
+pitch_d=module_size*tooth_count; pitch_r=pitch_d/2; outer_r=pitch_r+module_size;
+hub_d=bore_d+12; hub_w=thickness+4; tooth_depth=module_size*1.6; tooth_w=module_size*1.2;
+module part_250(){
+ difference(){
+  union(){cylinder(h=thickness,d=pitch_d,center=true); cylinder(h=hub_w,d=hub_d,center=true); for(k=[0:tooth_count-1]) rotate([0,0,360*k/tooth_count]) translate([pitch_r,0,0]) cube([tooth_depth,tooth_w,thickness],center=true);}
+  cylinder(h=hub_w+2,d=bore_d+0.3,center=true);
+  translate([0,bore_d/2,0]) cube([3,2,hub_w+2],center=true);
+ }
+}
+part_250();
+```
