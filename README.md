@@ -1,74 +1,69 @@
----
-title: Mechanical OpenSCAD Copilot
-emoji: ⚙️
-colorFrom: blue
-colorTo: yellow
-sdk: docker
-app_port: 7860
-suggested_hardware: cpu-basic
-short_description: Generate parametric OpenSCAD parts with RAG and OpenAI.
----
-
 # Mechanical OpenSCAD Copilot
 
-A stronger bachelor-project starter for an AI assistant that helps mechanical engineers generate valid, parametric OpenSCAD code with retrieval-augmented generation and selectable LLM providers.
+A bachelor-project application for generating parametric OpenSCAD code for mechanical parts using retrieval-augmented generation and selectable LLM providers.
 
-## What this prototype does
+## System Architecture
 
-- Generates parametric OpenSCAD for mechanical parts
-- Supports model selection between `Ollama` and `OpenAI`
-- Uses local RAG notes for OpenSCAD syntax and mechanical design patterns
-- Includes a more polished UI with model controls, references, validation signals, copy, and download
-- Keeps the architecture simple enough to explain in a graduation project report
+The project can be presented as four connected layers:
 
-## Permanent public deployment
+1. **UI Layer**
+   The frontend lets the user write a mechanical design prompt, choose the model provider, choose the generation model, and control the knowledge files used by the system.
 
-This repo is now prepared for Hugging Face Spaces as a Docker Space.
+2. **Retrieval Layer**
+   The backend retrieves relevant OpenSCAD knowledge and mechanical design knowledge from the local RAG documents. These files contain design rules, part-family references, and OpenSCAD guidance that are injected into the generation request.
 
-What to set in your Space settings:
+3. **LLM Generation Layer**
+   The generation layer sends the structured prompt and retrieved context to either:
+   - OpenAI models through the API
+   - Local Ollama models running on the same machine
 
-- Secret: `OPENAI_API_KEY`
+4. **Post-Processing and Validity Checks**
+   After generation, the system extracts the OpenSCAD output, applies validity checks, and returns references and validation signals to the user.
 
-What the hosted Space will use:
+## Main Features
 
-- Docker SDK
-- Public URL on Hugging Face Spaces
-- OpenAI for generation
-- TF-IDF retrieval by default, so the hosted app does not depend on local Ollama or local embedding weights
+- Mechanical prompt input with model selection
+- Support for OpenAI and local Ollama models
+- RAG with curated mechanical and OpenSCAD reference files
+- Parametric OpenSCAD generation
+- Retrieved-reference display in the interface
+- Post-generation checks for output quality and structure
+- Copy and download support for generated `.scad` files
 
-### Deploy from this machine
+## Project Structure
 
-1. Create a Hugging Face access token with write access, then set it locally:
+- [frontend/index.html](D:/Projects/CADIES-github-clean/frontend/index.html)  
+  Main interface layout
+
+- [frontend/main.js](D:/Projects/CADIES-github-clean/frontend/main.js)  
+  Frontend logic, API calls, provider/model handling, and UI updates
+
+- [frontend/styles.css](D:/Projects/CADIES-github-clean/frontend/styles.css)  
+  Visual styling and layout
+
+- [backend/app.py](D:/Projects/CADIES-github-clean/backend/app.py)  
+  FastAPI backend, retrieval logic, model routing, and validation
+
+- [backend/docs](D:/Projects/CADIES-github-clean/backend/docs)  
+  Curated RAG files for mechanical parts and OpenSCAD guidance
+
+## Setup Rules
+
+1. Use Python 3.10 or newer.
+2. Keep Ollama running locally if you want to use local models.
+3. Keep the RAG files inside [backend/docs](D:/Projects/CADIES-github-clean/backend/docs).
+4. Set `OPENAI_API_KEY` only if you want OpenAI generation.
+5. Use the backend from the `backend` folder and serve the frontend through FastAPI.
+
+## Local Setup
+
+1. Open a terminal in:
 
 ```powershell
-$env:HF_TOKEN = "hf_your_token_here"
+cd D:\Projects\CADIES-github-clean\backend
 ```
 
-2. Deploy in one command:
-
-```powershell
-.\deploy-to-hf-space.ps1 YOUR_USERNAME/mechanical-openscad-copilot
-```
-
-After the build finishes, your permanent public URL will be:
-
-```text
-https://huggingface.co/spaces/YOUR_USERNAME/mechanical-openscad-copilot
-```
-
-## Suggested project framing
-
-You can present this system as a mechanical-design copilot with four layers:
-
-1. User interface for mechanical prompt entry and model selection
-2. Retrieval layer that injects OpenSCAD and mechanical design knowledge
-3. LLM generation layer using OpenAI or local Ollama models
-4. Post-processing layer that extracts raw OpenSCAD and performs basic validity checks
-
-## Quickstart
-
-1. Open a terminal in `mistral-openscad-chat/backend`
-2. Create and activate a virtual environment:
+2. Create and activate the virtual environment:
 
 ```powershell
 python -m venv .venv
@@ -81,51 +76,73 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-4. Optional environment variables:
+4. Optional environment setup:
 
 ```powershell
 $env:OPENAI_API_KEY = "your-key"
-$env:OPENAI_MODEL = "gpt-4.1-mini"
+$env:OPENAI_MODEL = "gpt-5.2"
 $env:OLLAMA_BASE_URL = "http://127.0.0.1:11434"
-$env:OLLAMA_CHAT_MODELS = "codellama:latest,mistral:7b-instruct,qwen2.5-coder:7b,qwen3:8b"
+$env:OLLAMA_CHAT_MODELS = "qwen2.5-coder:7b,codellama:latest,mistral:7b-instruct"
 $env:EMBEDDING_BACKEND = "auto"
 ```
 
-If you want to use your local `nomic-embed-text:latest` embedding model through Ollama:
+5. Run the backend:
 
 ```powershell
-$env:EMBEDDING_BACKEND = "ollama"
-$env:OLLAMA_EMBED_MODEL = "nomic-embed-text:latest"
+uvicorn app:app --host 127.0.0.1 --port 8002
 ```
 
-If the sentence-transformer embedding model is not cached yet, the app automatically falls back to a TF-IDF retriever so the demo can still run offline.
+6. Open the app in the browser:
 
-5. Run the app:
+```text
+http://127.0.0.1:8002
+```
+
+## Ollama Usage
+
+To use local models, make sure Ollama is installed and running, then verify the models with:
 
 ```powershell
-uvicorn app:app --reload --host 0.0.0.0 --port 8000
+ollama list
 ```
 
-6. Open `http://localhost:8000`
+The app can use local generation models such as:
 
-## API overview
+- `qwen2.5-coder:7b`
+- `mistral:7b-instruct`
+- `codellama:latest`
 
-- `GET /api/status` returns health, RAG document count, and embedding backend
-- `GET /api/models` returns available providers and model lists
-- `POST /api/chat` generates OpenSCAD using retrieval context and the selected model
+## RAG Configuration
 
-## Good demo scenarios
+The project is intended to run with the curated RAG files only.  
+The active knowledge base is stored in:
 
-- Pillow block bearing housing
-- Motor mounting bracket with slots
-- Shaft coupler with clamping screws
-- Gearbox enclosure plate
-- Lead screw nut carriage holder
+- [backend/docs](D:/Projects/CADIES-github-clean/backend/docs)
 
-## Next improvements for the final bachelor project
+This setup is meant to keep the retrieval layer cleaner and more focused for mechanical part generation.
 
-- Add OpenSCAD rendering preview and STL export
-- Store full chat sessions and generated parts
-- Add a stronger syntax validator by calling OpenSCAD CLI
-- Expand the knowledge base with standard parts, tolerances, bearings, gears, and fasteners
-- Add evaluation metrics for code validity and engineering usefulness
+## Public Access from the Local Machine
+
+If you want the app to be reachable through a public link while still using local Ollama models, you can run the local backend and expose it through Cloudflare Tunnel.
+
+Helper scripts:
+
+- [start-local-app.ps1](D:/Projects/CADIES-github-clean/start-local-app.ps1)
+- [start-public-tunnel.ps1](D:/Projects/CADIES-github-clean/start-public-tunnel.ps1)
+- [install-cloudflared.ps1](D:/Projects/CADIES-github-clean/install-cloudflared.ps1)
+
+Run:
+
+```powershell
+cd D:\Projects\CADIES-github-clean
+.\start-local-app.ps1
+```
+
+Then in another terminal:
+
+```powershell
+cd D:\Projects\CADIES-github-clean
+.\start-public-tunnel.ps1
+```
+
+This gives a public URL while the app still uses the Ollama models installed on the same local machine.
